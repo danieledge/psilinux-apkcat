@@ -1,0 +1,14 @@
+name	font-noto-tamil
+version	2026.12.01-r0
+description	Noto Sans Tamil (UI) and Serif Tamil fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	5667575
+installed-size	11057073
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-tamil-2026.12.01-r0.apk
+checksum	Q1giDCwdt0cd3aLX3EruMd3CA0RxY=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

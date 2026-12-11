@@ -1,0 +1,14 @@
+name	freerdp-dev
+version	3.33.1-r0
+description	FreeRDP client (development files)
+url	https://www.freerdp.com/
+license	Apache-2.0
+size	428548
+installed-size	2368239
+depends	freerdp-libs=3.33.1-r0 pkgconfig
+origin	freerdp
+repo	community
+file	freerdp-dev-3.33.1-r0.apk
+checksum	Q1bCxYqT0G8cag1ADfSBNFWxNxtjg=
+dep	freerdp-libs=3.33.1-r0	freerdp-libs
+dep	pkgconfig	pkgconf

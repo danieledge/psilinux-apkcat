@@ -1,0 +1,14 @@
+name	font-noto-sinhala
+version	2026.12.01-r0
+description	Noto Sans Sinhala (UI) and Serif Sinhala fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	13844956
+installed-size	33944483
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-sinhala-2026.12.01-r0.apk
+checksum	Q1Tj5pVvzEAMQgnJLki+Mzv6FXlag=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

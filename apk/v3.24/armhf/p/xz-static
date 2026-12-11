@@ -1,0 +1,13 @@
+name	xz-static
+version	5.8.5-r0
+description	Library and CLI tools for XZ and LZMA compressed files (static library)
+url	https://tukaani.org/xz/
+license	GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
+size	137377
+installed-size	330494
+depends	xz-dev
+origin	xz
+repo	main
+file	xz-static-5.8.5-r0.apk
+checksum	Q1iTa6R7Cvta9aoV0sJ14bf5As3nk=
+dep	xz-dev	xz-dev

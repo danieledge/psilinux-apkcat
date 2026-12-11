@@ -1,0 +1,13 @@
+name	font-noto-extra
+version	2026.12.01-r0
+description	Noto font families for Latin, Cyrillic and Greek scripts (extra weights and variants)
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	81570858
+installed-size	160905768
+depends	font-noto=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-extra-2026.12.01-r0.apk
+checksum	Q1gUlSpNop2MiCGyHDFXRK2DXBZBY=
+dep	font-noto=2026.12.01-r0	font-noto

@@ -1,0 +1,14 @@
+name	cloud-init-datasource-exoscale
+version	26.2.1-r0
+description	Cloud-init Exoscale datasource
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	4606
+installed-size	8830
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-exoscale-26.2.1-r0.apk
+checksum	Q17/TfT+q8/CBPM06Sbkam9pudIVI=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3

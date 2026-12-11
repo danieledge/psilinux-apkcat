@@ -1,0 +1,14 @@
+name	cloud-init-datasource-upcloud-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-upcloud
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5507
+installed-size	7378
+depends	cloud-init-datasource-upcloud=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-upcloud-pyc-26.2.1-r0.apk
+checksum	Q1dpTlPBnsWGqK2+6vHsA8aOsh6aE=
+dep	cloud-init-datasource-upcloud=26.2.1-r0	cloud-init-datasource-upcloud
+dep	python3~3.14	python3

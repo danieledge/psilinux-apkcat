@@ -1,0 +1,12 @@
+name	zfs-openrc
+version	2.4.5-r0
+description	Advanced filesystem and volume manager (OpenRC init scripts)
+url	https://openzfs.org
+license	CDDL-1.0
+size	8867
+installed-size	24044
+depends	
+origin	zfs
+repo	main
+file	zfs-openrc-2.4.5-r0.apk
+checksum	Q1rugYoa5JSvxaZS1G/ItOtnX7ylk=

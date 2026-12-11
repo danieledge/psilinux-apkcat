@@ -1,0 +1,15 @@
+name	libssl3
+version	3.5.10-r0
+description	SSL shared libraries
+url	https://www.openssl.org/
+license	Apache-2.0
+size	383253
+installed-size	827872
+depends	libcrypto3=3.5.10-r0 so:libc.musl-armhf.so.1 so:libcrypto.so.3
+origin	openssl
+repo	main
+file	libssl3-3.5.10-r0.apk
+checksum	Q1N9Qh4KEYvv3HovfrWd+5pkXFvvY=
+dep	libcrypto3=3.5.10-r0	libcrypto3
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libcrypto.so.3	libcrypto3

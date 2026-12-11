@@ -1,0 +1,14 @@
+name	cloud-init-datasource-cloudcix
+version	26.2.1-r0
+description	Cloud-init CloudCIX datasource
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	3536
+installed-size	5311
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-cloudcix-26.2.1-r0.apk
+checksum	Q1kd/LZ79K5a123iZ4wNLCn+7WHoA=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3

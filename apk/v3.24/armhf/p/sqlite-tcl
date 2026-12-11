@@ -1,0 +1,14 @@
+name	sqlite-tcl
+version	3.54.1-r0
+description	Sqlite Tcl Extension Architecture (TEA)
+url	https://www.sqlite.org/
+license	blessing
+size	22374
+installed-size	47365
+depends	so:libc.musl-armhf.so.1 so:libsqlite3.so.0
+origin	sqlite-tools
+repo	main
+file	sqlite-tcl-3.54.1-r0.apk
+checksum	Q1DiEmX52PX7q7/0iBZXDrpZ7nLug=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libsqlite3.so.0	sqlite-libs

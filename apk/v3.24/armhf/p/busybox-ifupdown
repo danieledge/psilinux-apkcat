@@ -1,0 +1,12 @@
+name	busybox-ifupdown
+version	1.37.0-r32
+description	placeholder package for busybox ifupdown
+url	https://busybox.net/
+license	GPL-2.0-only
+size	1294
+installed-size	0
+depends	
+origin	busybox
+repo	main
+file	busybox-ifupdown-1.37.0-r32.apk
+checksum	Q14fHXDEKzg+gbhhM/tKZSS0kqGvk=

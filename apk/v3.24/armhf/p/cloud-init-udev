@@ -1,0 +1,12 @@
+name	cloud-init-udev
+version	26.2.1-r0
+description	Cloud instance init scripts (udev rules)
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	2267
+installed-size	1951
+depends	
+origin	cloud-init
+repo	community
+file	cloud-init-udev-26.2.1-r0.apk
+checksum	Q1aVUb02Sh1H+w/3z2fyjcECM/ENY=

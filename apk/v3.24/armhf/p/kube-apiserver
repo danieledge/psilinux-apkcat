@@ -1,0 +1,12 @@
+name	kube-apiserver
+version	1.36.8-r0
+description	Kubernetes - kube-apiserver
+url	https://kubernetes.io/
+license	Apache-2.0
+size	26731004
+installed-size	89625412
+depends	
+origin	kubernetes
+repo	community
+file	kube-apiserver-1.36.8-r0.apk
+checksum	Q1xu64MZzdTka/E09n2kuOrGFMVo0=

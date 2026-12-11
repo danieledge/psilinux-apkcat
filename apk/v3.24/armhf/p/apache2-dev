@@ -1,0 +1,14 @@
+name	apache2-dev
+version	2.4.72-r0
+description	A high performance Unix-based HTTP server (development files)
+url	https://httpd.apache.org/
+license	Apache-2.0
+size	222391
+installed-size	920784
+depends	perl apr-util-dev
+origin	apache2
+repo	main
+file	apache2-dev-2.4.72-r0.apk
+checksum	Q1KH0ejLLQ4mvpgrH+e1JDE0rZWRU=
+dep	perl	perl
+dep	apr-util-dev	apr-util-dev

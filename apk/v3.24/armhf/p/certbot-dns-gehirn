@@ -1,0 +1,14 @@
+name	certbot-dns-gehirn
+version	5.10.0-r0
+description	Official DNS provider integrations for certbot
+url	https://github.com/certbot/certbot
+license	Apache-2.0
+size	10128
+installed-size	21080
+depends	py3-dns-lexicon python3~3.14
+origin	certbot-dns
+repo	community
+file	certbot-dns-gehirn-5.10.0-r0.apk
+checksum	Q1u0kPyd9rotJmno6d4+upIpwvgGc=
+dep	py3-dns-lexicon	py3-dns-lexicon
+dep	python3~3.14	python3

@@ -1,0 +1,17 @@
+name	kubeadm
+version	1.36.8-r0
+description	Kubernetes - kubeadm
+url	https://kubernetes.io/
+license	Apache-2.0
+size	20537802
+installed-size	75477612
+depends	iproute2 socat ethtool conntrack-tools cri-tools
+origin	kubernetes
+repo	community
+file	kubeadm-1.36.8-r0.apk
+checksum	Q1Q0uLf/fKFsHfGKIEiwpkem53puQ=
+dep	iproute2	iproute2
+dep	socat	socat
+dep	ethtool	ethtool
+dep	conntrack-tools	conntrack-tools
+dep	cri-tools	cri-tools

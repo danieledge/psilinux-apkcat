@@ -1,0 +1,12 @@
+name	imagemagick-perlmagick-doc
+version	7.1.2.37-r0
+description	PerlMagick Perl Module Documentation for ImageMagick
+url	https://imagemagick.org/
+license	ImageMagick
+size	4775
+installed-size	2925
+depends	
+origin	imagemagick
+repo	community
+file	imagemagick-perlmagick-doc-7.1.2.37-r0.apk
+checksum	Q1l1axvjF80jzsnyM2454Yk1yXQhI=

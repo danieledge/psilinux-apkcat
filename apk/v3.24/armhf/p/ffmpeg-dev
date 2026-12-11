@@ -1,0 +1,20 @@
+name	ffmpeg-dev
+version	8.1.4-r0
+description	Complete and free Internet live audio and video broadcasting solution for Linux/Unix (development files)
+url	https://ffmpeg.org/
+license	GPL-2.0-or-later AND LGPL-2.1-or-later
+size	371892
+installed-size	1552571
+depends	ffmpeg-libavcodec=8.1.4-r0 ffmpeg-libavdevice=8.1.4-r0 ffmpeg-libavfilter=8.1.4-r0 ffmpeg-libavformat=8.1.4-r0 ffmpeg-libavutil=8.1.4-r0 ffmpeg-libswresample=8.1.4-r0 ffmpeg-libswscale=8.1.4-r0 pkgconfig
+origin	ffmpeg
+repo	community
+file	ffmpeg-dev-8.1.4-r0.apk
+checksum	Q1wrZRSaBMZy4/KaYkCJF3mI8dLKs=
+dep	ffmpeg-libavcodec=8.1.4-r0	ffmpeg-libavcodec
+dep	ffmpeg-libavdevice=8.1.4-r0	ffmpeg-libavdevice
+dep	ffmpeg-libavfilter=8.1.4-r0	ffmpeg-libavfilter
+dep	ffmpeg-libavformat=8.1.4-r0	ffmpeg-libavformat
+dep	ffmpeg-libavutil=8.1.4-r0	ffmpeg-libavutil
+dep	ffmpeg-libswresample=8.1.4-r0	ffmpeg-libswresample
+dep	ffmpeg-libswscale=8.1.4-r0	ffmpeg-libswscale
+dep	pkgconfig	pkgconf

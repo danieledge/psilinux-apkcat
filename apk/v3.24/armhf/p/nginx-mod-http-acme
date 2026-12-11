@@ -1,0 +1,17 @@
+name	nginx-mod-http-acme
+version	0.4.1-r8
+description	NGINX module implementing automatic certificate management (ACMEv2) protocol
+url	https://github.com/nginx/nginx-acme
+license	Apache-2.0
+size	435247
+installed-size	820019
+depends	nginx~1.30.9 so:libc.musl-armhf.so.1 so:libcrypto.so.3 so:libgcc_s.so.1 so:libssl.so.3
+origin	nginx-mod-http-acme
+repo	community
+file	nginx-mod-http-acme-0.4.1-r8.apk
+checksum	Q1bQ+KD22xcKP1vIv3m5edayTuiCY=
+dep	nginx~1.30.9	nginx
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libcrypto.so.3	libcrypto3
+dep	so:libgcc_s.so.1	libgcc
+dep	so:libssl.so.3	libssl3

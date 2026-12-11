@@ -1,0 +1,14 @@
+name	cloud-init-datasource-configdrive-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-configdrive
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	9347
+installed-size	14890
+depends	cloud-init-datasource-configdrive=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-configdrive-pyc-26.2.1-r0.apk
+checksum	Q1xze4XcSH1Ws/knPFCrsppOjeAwM=
+dep	cloud-init-datasource-configdrive=26.2.1-r0	cloud-init-datasource-configdrive
+dep	python3~3.14	python3

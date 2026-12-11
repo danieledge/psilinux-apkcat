@@ -1,0 +1,13 @@
+name	kubelet
+version	1.36.8-r0
+description	Kubernetes - kubelet
+url	https://kubernetes.io/
+license	Apache-2.0
+size	19836106
+installed-size	62480277
+depends	iptables
+origin	kubernetes
+repo	community
+file	kubelet-1.36.8-r0.apk
+checksum	Q1QX1qO5qO3zaHgX/At07mTLdx1BA=
+dep	iptables	iptables

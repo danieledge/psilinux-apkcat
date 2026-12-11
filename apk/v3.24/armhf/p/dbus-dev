@@ -1,0 +1,14 @@
+name	dbus-dev
+version	1.16.6-r0
+description	Freedesktop.org message bus system (development files)
+url	https://www.freedesktop.org/Software/dbus
+license	AFL-2.1 OR GPL-2.0-or-later
+size	28135
+installed-size	131035
+depends	dbus-libs=1.16.6-r0 pkgconfig
+origin	dbus
+repo	main
+file	dbus-dev-1.16.6-r0.apk
+checksum	Q1eS54kuLYFlVMSJYTabf5u04Pw0U=
+dep	dbus-libs=1.16.6-r0	dbus-libs
+dep	pkgconfig	pkgconf

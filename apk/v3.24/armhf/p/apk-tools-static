@@ -1,0 +1,12 @@
+name	apk-tools-static
+version	3.0.12-r0
+description	Alpine Package Keeper - static binary
+url	https://gitlab.alpinelinux.org/alpine/apk-tools
+license	GPL-2.0-only
+size	1933998
+installed-size	4079776
+depends	
+origin	apk-tools
+repo	main
+file	apk-tools-static-3.0.12-r0.apk
+checksum	Q1hReLgojNaqlEVympldXWrrW2Omo=

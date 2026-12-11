@@ -1,0 +1,16 @@
+name	imagemagick-dev
+version	7.1.2.37-r0
+description	Collection of tools and libraries for many image formats (development files)
+url	https://imagemagick.org/
+license	ImageMagick
+size	146213
+installed-size	821815
+depends	imagemagick=7.1.2.37-r0 imagemagick-c++=7.1.2.37-r0 imagemagick-libs=7.1.2.37-r0 pkgconfig
+origin	imagemagick
+repo	community
+file	imagemagick-dev-7.1.2.37-r0.apk
+checksum	Q1CKV9QfGEB+G25btSRwr6h3+o22s=
+dep	imagemagick=7.1.2.37-r0	imagemagick
+dep	imagemagick-c++=7.1.2.37-r0	imagemagick-c++
+dep	imagemagick-libs=7.1.2.37-r0	imagemagick-libs
+dep	pkgconfig	pkgconf

@@ -1,0 +1,14 @@
+name	librelp-dev
+version	1.15.0-r0
+description	The Reliable Event Logging Protocol library (development files)
+url	https://www.rsyslog.com
+license	Apache-2.0
+size	6953
+installed-size	17216
+depends	librelp=1.15.0-r0 pkgconfig
+origin	librelp
+repo	main
+file	librelp-dev-1.15.0-r0.apk
+checksum	Q1/0+jyZ08DEVasUsZ6mxb5VHYAdg=
+dep	librelp=1.15.0-r0	librelp
+dep	pkgconfig	pkgconf

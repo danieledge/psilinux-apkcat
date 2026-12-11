@@ -1,0 +1,14 @@
+name	cloud-init-datasource-akamai-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-akamai
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	8418
+installed-size	14397
+depends	cloud-init-datasource-akamai=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-akamai-pyc-26.2.1-r0.apk
+checksum	Q1xD1x7QJOapnQ+Gm9g+ioZBRuAfM=
+dep	cloud-init-datasource-akamai=26.2.1-r0	cloud-init-datasource-akamai
+dep	python3~3.14	python3

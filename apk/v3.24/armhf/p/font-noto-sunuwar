@@ -1,0 +1,14 @@
+name	font-noto-sunuwar
+version	2026.12.01-r0
+description	Noto Sans Sunuwar font
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	10977
+installed-size	14826
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-sunuwar-2026.12.01-r0.apk
+checksum	Q1JDRpsGF0s7HnPVMKeJnRckxpPBs=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

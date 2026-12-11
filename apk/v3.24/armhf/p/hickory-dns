@@ -1,0 +1,15 @@
+name	hickory-dns
+version	0.26.4-r0
+description	A safe and secure DNS server with DNSSEC support
+url	https://hickory-dns.org/
+license	Apache-2.0 OR MIT
+size	2643185
+installed-size	5387887
+depends	/bin/sh so:libc.musl-armhf.so.1 so:libgcc_s.so.1
+origin	hickory-dns
+repo	community
+file	hickory-dns-0.26.4-r0.apk
+checksum	Q1n+ZEypi8wzzsfsfePLliGU73tgU=
+dep	/bin/sh	busybox-binsh
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libgcc_s.so.1	libgcc

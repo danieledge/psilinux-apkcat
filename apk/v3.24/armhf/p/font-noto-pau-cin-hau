@@ -1,0 +1,14 @@
+name	font-noto-pau-cin-hau
+version	2026.12.01-r0
+description	Noto Sans Pau Cin Hau font
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	7388
+installed-size	9282
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-pau-cin-hau-2026.12.01-r0.apk
+checksum	Q1FhtcOSjYfUBi5+IKcAg8XZ20IBs=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

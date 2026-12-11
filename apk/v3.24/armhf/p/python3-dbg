@@ -1,0 +1,12 @@
+name	python3-dbg
+version	3.14.11-r0
+description	High-level scripting language (debug symbols)
+url	https://www.python.org/
+license	PSF-2.0
+size	16523925
+installed-size	39002036
+depends	!python3<3.14.11-r0 !python3>3.14.11-r0
+origin	python3
+repo	main
+file	python3-dbg-3.14.11-r0.apk
+checksum	Q1PCNEtu5thfwpSZ6MANmYLNbUQhM=

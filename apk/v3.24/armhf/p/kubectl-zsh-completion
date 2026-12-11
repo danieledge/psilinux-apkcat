@@ -1,0 +1,12 @@
+name	kubectl-zsh-completion
+version	1.36.8-r0
+description	Zsh completions for kubectl
+url	https://kubernetes.io/
+license	Apache-2.0
+size	4440
+installed-size	8414
+depends	
+origin	kubernetes
+repo	community
+file	kubectl-zsh-completion-1.36.8-r0.apk
+checksum	Q1gtZNgiQJtPhW7xQqQgv9aPKxJY0=

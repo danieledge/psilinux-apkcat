@@ -1,0 +1,14 @@
+name	python3-gdbm
+version	3.14.11-r0
+description	Python backend for GNU gdbm
+url	https://www.python.org/
+license	PSF-2.0
+size	9241
+installed-size	18032
+depends	so:libc.musl-armhf.so.1 so:libgdbm.so.6
+origin	python3-extra
+repo	main
+file	python3-gdbm-3.14.11-r0.apk
+checksum	Q1muKuYzoGTJ8wQuDIhiv0tP+NXF4=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libgdbm.so.6	gdbm

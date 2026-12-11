@@ -1,0 +1,12 @@
+name	containerd-systemd
+version	2.3.8-r0
+description	An open and reliable container runtime (systemd files)
+url	https://containerd.io/
+license	Apache-2.0
+size	2367
+installed-size	1242
+depends	
+origin	containerd
+repo	community
+file	containerd-systemd-2.3.8-r0.apk
+checksum	Q1bqsX5bwCRNzmoH7/blIoyIWjuSQ=

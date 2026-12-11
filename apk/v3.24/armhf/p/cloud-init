@@ -1,0 +1,28 @@
+name	cloud-init
+version	26.2.1-r0
+description	Cloud instance init scripts
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	524860
+installed-size	2031322
+depends	blkid dmidecode cloud-utils-growpart iproute2-minimal python3 py3-configobj py3-jinja2 py3-jsonpatch py3-jsonschema py3-requests py3-yaml shadow tzdata cloud-init-datasources=26.2.1-r0 /bin/sh python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-26.2.1-r0.apk
+checksum	Q1L3iBz+C0JsVB60ht6CspkNTw02Q=
+dep	blkid	blkid
+dep	dmidecode	dmidecode
+dep	cloud-utils-growpart	cloud-utils-growpart
+dep	iproute2-minimal	iproute2-minimal
+dep	python3	python3
+dep	py3-configobj	py3-configobj
+dep	py3-jinja2	py3-jinja2
+dep	py3-jsonpatch	py3-jsonpatch
+dep	py3-jsonschema	py3-jsonschema
+dep	py3-requests	py3-requests
+dep	py3-yaml	py3-yaml
+dep	shadow	shadow
+dep	tzdata	tzdata
+dep	cloud-init-datasources=26.2.1-r0	cloud-init-datasources
+dep	/bin/sh	busybox-binsh
+dep	python3~3.14	python3

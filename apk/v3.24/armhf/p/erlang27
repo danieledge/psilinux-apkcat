@@ -1,0 +1,16 @@
+name	erlang27
+version	27.3.4.20-r0
+description	General-purpose programming language and runtime environment, version 27
+url	https://www.erlang.org/
+license	Apache-2.0
+size	35872836
+installed-size	75071486
+depends	so:libc.musl-armhf.so.1 so:libcrypto.so.3 so:libncursesw.so.6 so:libz.so.1
+origin	erlang27
+repo	community
+file	erlang27-27.3.4.20-r0.apk
+checksum	Q1kBRMbvW4h3ki1DcKvT1eKhZhE3Y=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libcrypto.so.3	libcrypto3
+dep	so:libncursesw.so.6	libncursesw
+dep	so:libz.so.1	zlib

@@ -1,0 +1,12 @@
+name	eturnal-openrc
+version	1.12.2-r2
+description	STUN/TURN server (OpenRC init scripts)
+url	https://eturnal.net
+license	Apache-2.0
+size	2252
+installed-size	1045
+depends	
+origin	eturnal
+repo	community
+file	eturnal-openrc-1.12.2-r2.apk
+checksum	Q1Ebnnwl4Rjwu2BswyoAs5OWl2Y78=

@@ -1,0 +1,12 @@
+name	mongooseim-dev
+version	6.3.3-r20
+description	Robust, scalable and efficient XMPP server aimed at large installations (development files)
+url	https://www.erlang-solutions.com/products/mongooseim.html
+license	GPL-2.0-or-later
+size	63052
+installed-size	242756
+depends	
+origin	mongooseim
+repo	community
+file	mongooseim-dev-6.3.3-r20.apk
+checksum	Q1OOa43N3DNDbLTRRHpwJb8DDaDxE=

@@ -1,0 +1,12 @@
+name	ffmpeg-doc
+version	8.1.4-r0
+description	Complete and free Internet live audio and video broadcasting solution for Linux/Unix (documentation)
+url	https://ffmpeg.org/
+license	GPL-2.0-or-later AND LGPL-2.1-or-later
+size	1919278
+installed-size	1915037
+depends	
+origin	ffmpeg
+repo	community
+file	ffmpeg-doc-8.1.4-r0.apk
+checksum	Q1gMCzy5J9BhXdqozHDV3Kxs++mEg=

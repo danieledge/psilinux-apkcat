@@ -1,0 +1,14 @@
+name	sqlite
+version	3.54.1-r0
+description	C library that implements an SQL database engine
+url	https://www.sqlite.org/
+license	blessing
+size	1057901
+installed-size	1970076
+depends	so:libc.musl-armhf.so.1 so:libreadline.so.8
+origin	sqlite
+repo	main
+file	sqlite-3.54.1-r0.apk
+checksum	Q1Oobrh2wwYbZB7AyAJVh4Jcf8RdA=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libreadline.so.8	readline

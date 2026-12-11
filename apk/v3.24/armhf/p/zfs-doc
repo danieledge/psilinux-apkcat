@@ -1,0 +1,12 @@
+name	zfs-doc
+version	2.4.5-r0
+description	Advanced filesystem and volume manager (documentation)
+url	https://openzfs.org
+license	CDDL-1.0
+size	302202
+installed-size	312015
+depends	
+origin	zfs
+repo	main
+file	zfs-doc-2.4.5-r0.apk
+checksum	Q1bOqDLGfd7Vfc7RAk+ygFyd6Yi0E=

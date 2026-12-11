@@ -1,0 +1,12 @@
+name	newsboat-doc
+version	2.45.1-r0
+description	RSS/Atom feed reader for text terminals (documentation)
+url	https://newsboat.org/
+license	MIT
+size	185688
+installed-size	649480
+depends	
+origin	newsboat
+repo	community
+file	newsboat-doc-2.45.1-r0.apk
+checksum	Q1eX85tyflM2Ecc7AAFFmauLbgK7k=

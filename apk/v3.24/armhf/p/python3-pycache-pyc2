@@ -1,0 +1,12 @@
+name	python3-pycache-pyc2
+version	3.14.11-r0
+description	High-level scripting language (.opt-2.pyc pycache files)
+url	https://www.python.org/
+license	PSF-2.0
+size	4007114
+installed-size	10456543
+depends	
+origin	python3
+repo	main
+file	python3-pycache-pyc2-3.14.11-r0.apk
+checksum	Q1hxOFY0XH+4eUW0AddhE8XQQiKsU=

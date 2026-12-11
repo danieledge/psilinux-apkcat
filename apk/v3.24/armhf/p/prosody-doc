@@ -1,0 +1,12 @@
+name	prosody-doc
+version	13.0.8-r0
+description	Lua based Jabber/XMPP server (documentation)
+url	https://prosody.im/
+license	MIT
+size	3712
+installed-size	1956
+depends	
+origin	prosody
+repo	community
+file	prosody-doc-13.0.8-r0.apk
+checksum	Q1JrRLpBKIs8OYh/qOYWaTRyDOKZc=

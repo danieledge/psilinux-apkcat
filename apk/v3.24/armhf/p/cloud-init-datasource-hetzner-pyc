@@ -1,0 +1,14 @@
+name	cloud-init-datasource-hetzner-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-hetzner
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	7161
+installed-size	11176
+depends	cloud-init-datasource-hetzner=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-hetzner-pyc-26.2.1-r0.apk
+checksum	Q16fXkiHNjUDc2oTsYfuCemsaYwf0=
+dep	cloud-init-datasource-hetzner=26.2.1-r0	cloud-init-datasource-hetzner
+dep	python3~3.14	python3
