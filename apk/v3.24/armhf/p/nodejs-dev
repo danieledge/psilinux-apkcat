@@ -1,0 +1,14 @@
+name	nodejs-dev
+version	24.24.0-r0
+description	JavaScript runtime built on V8 engine - LTS version (development files)
+url	https://nodejs.org/
+license	MIT
+size	311429
+installed-size	1393884
+depends	nodejs-libs=24.24.0-r0 pkgconfig
+origin	nodejs
+repo	main
+file	nodejs-dev-24.24.0-r0.apk
+checksum	Q1rknUwtQQ15m5QwufdiCyqzmYW0E=
+dep	nodejs-libs=24.24.0-r0	nodejs-libs
+dep	pkgconfig	pkgconf

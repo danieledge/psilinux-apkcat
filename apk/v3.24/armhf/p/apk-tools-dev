@@ -1,0 +1,16 @@
+name	apk-tools-dev
+version	3.0.12-r0
+description	Alpine Package Keeper - package manager for alpine (development files)
+url	https://gitlab.alpinelinux.org/alpine/apk-tools
+license	GPL-2.0-only
+size	24884
+installed-size	92883
+depends	libapk=3.0.12-r0 pc:openssl pc:zlib pkgconfig
+origin	apk-tools
+repo	main
+file	apk-tools-dev-3.0.12-r0.apk
+checksum	Q104C44u+Zj7Gv2KkChGPy6RUDw3w=
+dep	libapk=3.0.12-r0	libapk
+dep	pc:openssl	openssl-dev
+dep	pc:zlib	zlib-dev
+dep	pkgconfig	pkgconf

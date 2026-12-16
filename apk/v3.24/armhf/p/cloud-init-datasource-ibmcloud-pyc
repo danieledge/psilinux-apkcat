@@ -1,0 +1,14 @@
+name	cloud-init-datasource-ibmcloud-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-ibmcloud
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	11411
+installed-size	20412
+depends	cloud-init-datasource-ibmcloud=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-ibmcloud-pyc-26.2.1-r0.apk
+checksum	Q1gdRVf60jb3WRRGdaUav3uUuiV3Y=
+dep	cloud-init-datasource-ibmcloud=26.2.1-r0	cloud-init-datasource-ibmcloud
+dep	python3~3.14	python3

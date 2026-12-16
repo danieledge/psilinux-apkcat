@@ -1,0 +1,14 @@
+name	font-noto-tai
+version	2026.12.01-r0
+description	Noto Sans Tai Le, Tai Tham and Tai Viet fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	253096
+installed-size	521101
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-tai-2026.12.01-r0.apk
+checksum	Q1p9RM+8qnxdU0zr9Ztqzz7BqxCS0=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

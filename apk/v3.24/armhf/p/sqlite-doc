@@ -1,0 +1,12 @@
+name	sqlite-doc
+version	3.54.1-r0
+description	C library that implements an SQL database engine (documentation)
+url	https://www.sqlite.org/
+license	blessing
+size	6030
+installed-size	6226
+depends	
+origin	sqlite
+repo	main
+file	sqlite-doc-3.54.1-r0.apk
+checksum	Q1LXYXS2ZUuOKHLgq7EpdJkVqeMmg=

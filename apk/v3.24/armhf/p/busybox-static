@@ -1,0 +1,12 @@
+name	busybox-static
+version	1.37.0-r32
+description	Statically linked Busybox
+url	https://busybox.net/
+license	GPL-2.0-only
+size	709319
+installed-size	1259092
+depends	
+origin	busybox
+repo	main
+file	busybox-static-1.37.0-r32.apk
+checksum	Q1N4NJY5JpUN6GY0RPiqcXYvaCjgA=

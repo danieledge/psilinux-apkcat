@@ -1,0 +1,14 @@
+name	busybox-extras-openrc
+version	1.37.0-r32
+description	Size optimized toolbox of many common UNIX utilities
+url	https://busybox.net/
+license	GPL-2.0-only
+size	2336
+installed-size	1241
+depends	openrc>=0.24.1-r6 busybox-extras
+origin	busybox
+repo	main
+file	busybox-extras-openrc-1.37.0-r32.apk
+checksum	Q1fC+VE16XHK2XTklry7KJ+5HhnRc=
+dep	openrc>=0.24.1-r6	openrc
+dep	busybox-extras	busybox-extras

@@ -1,0 +1,12 @@
+name	mercurial-doc
+version	7.2.6-r0
+description	Scalable distributed SCM tool (documentation)
+url	https://www.mercurial-scm.org/
+license	GPL-2.0-or-later
+size	197007
+installed-size	194407
+depends	
+origin	mercurial
+repo	community
+file	mercurial-doc-7.2.6-r0.apk
+checksum	Q1RrC6bYXmQVnBMdPzfD8eOSjXs2E=

@@ -1,0 +1,12 @@
+name	kubeadm-zsh-completion
+version	1.36.8-r0
+description	Zsh completions for kubeadm
+url	https://kubernetes.io/
+license	Apache-2.0
+size	11707
+installed-size	178386
+depends	
+origin	kubernetes
+repo	community
+file	kubeadm-zsh-completion-1.36.8-r0.apk
+checksum	Q1iQh26zhimvSXzkDOG+K1G5eCyzk=

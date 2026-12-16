@@ -1,0 +1,14 @@
+name	cloud-init-distros
+version	26.2.1-r0
+description	Cloud-init non-Alpine distro modules (for devel net-convert)
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	70620
+installed-size	201280
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-distros-26.2.1-r0.apk
+checksum	Q1C9cyL/7wJulfSkNJKf01cca4Pmw=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3

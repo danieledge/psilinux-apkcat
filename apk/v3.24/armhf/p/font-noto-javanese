@@ -1,0 +1,14 @@
+name	font-noto-javanese
+version	2026.12.01-r0
+description	Noto Sans Javanese font
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	95641
+installed-size	234071
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-javanese-2026.12.01-r0.apk
+checksum	Q1cpFHFxbi2F/9R84CAX1aOj0M608=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

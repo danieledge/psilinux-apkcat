@@ -1,0 +1,15 @@
+name	sqlite-dev
+version	3.54.1-r0
+description	C library that implements an SQL database engine (development files)
+url	https://www.sqlite.org/
+license	blessing
+size	188019
+installed-size	735537
+depends	sqlite=3.54.1-r0 sqlite-libs=3.54.1-r0 pkgconfig
+origin	sqlite
+repo	main
+file	sqlite-dev-3.54.1-r0.apk
+checksum	Q1U6roDYn4kfZueEblJWwvO2X3cS0=
+dep	sqlite=3.54.1-r0	sqlite
+dep	sqlite-libs=3.54.1-r0	sqlite-libs
+dep	pkgconfig	pkgconf

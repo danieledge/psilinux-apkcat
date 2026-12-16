@@ -1,0 +1,12 @@
+name	krb5-doc
+version	1.22.4-r0
+description	The Kerberos network authentication system (documentation)
+url	https://web.mit.edu/kerberos/www/
+license	MIT
+size	87799
+installed-size	83227
+depends	
+origin	krb5
+repo	main
+file	krb5-doc-1.22.4-r0.apk
+checksum	Q16wHJtk+kEqdtDGusQ3p10Tudf+o=

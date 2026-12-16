@@ -1,0 +1,12 @@
+name	syslog-ng-openrc
+version	4.11.0-r1
+description	Next generation logging daemon (OpenRC init scripts)
+url	https://www.syslog-ng.com/products/open-source-log-management/
+license	GPL-2.0-or-later
+size	2076
+installed-size	1041
+depends	
+origin	syslog-ng
+repo	main
+file	syslog-ng-openrc-4.11.0-r1.apk
+checksum	Q1NvUg5ZrEx1FUtPZzzgSFHYVvhLg=

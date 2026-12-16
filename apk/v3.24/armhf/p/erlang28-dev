@@ -1,0 +1,13 @@
+name	erlang28-dev
+version	28.5.0.9-r0
+description	General-purpose programming language and runtime environment, version 28 (development files)
+url	https://www.erlang.org/
+license	Apache-2.0
+size	770543
+installed-size	3454372
+depends	erlang28=28.5.0.9-r0
+origin	erlang28
+repo	community
+file	erlang28-dev-28.5.0.9-r0.apk
+checksum	Q10BbwtwRrbV32Bu7gbx6t9wJYBOg=
+dep	erlang28=28.5.0.9-r0	erlang28

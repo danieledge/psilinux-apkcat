@@ -1,0 +1,12 @@
+name	imagemagick-doc
+version	7.1.2.37-r0
+description	Collection of tools and libraries for many image formats (documentation)
+url	https://imagemagick.org/
+license	ImageMagick
+size	6470586
+installed-size	10304291
+depends	
+origin	imagemagick
+repo	community
+file	imagemagick-doc-7.1.2.37-r0.apk
+checksum	Q1RuaMaMgAoVKgumN97IZlpIE8YMk=

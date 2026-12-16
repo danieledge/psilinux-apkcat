@@ -1,0 +1,16 @@
+name	weechat-perl
+version	4.10.6-r0
+description	WeeChat perl plugin
+url	https://weechat.org
+license	GPL-3.0-or-later
+size	74732
+installed-size	268056
+depends	weechat perl-pod-parser so:libc.musl-armhf.so.1 so:libperl.so
+origin	weechat
+repo	community
+file	weechat-perl-4.10.6-r0.apk
+checksum	Q1O3yRf8n5Tdtj6cMHKaBcPBffJzg=
+dep	weechat	weechat
+dep	perl-pod-parser	perl-pod-parser
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libperl.so	perl

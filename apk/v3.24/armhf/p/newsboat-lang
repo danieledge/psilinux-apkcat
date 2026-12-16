@@ -1,0 +1,12 @@
+name	newsboat-lang
+version	2.45.1-r0
+description	Languages for package newsboat
+url	https://newsboat.org/
+license	MIT
+size	212835
+installed-size	601829
+depends	
+origin	newsboat
+repo	community
+file	newsboat-lang-2.45.1-r0.apk
+checksum	Q1A1iahHT5fShF3dReZmKAypjneV4=

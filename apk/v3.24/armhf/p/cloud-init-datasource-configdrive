@@ -1,0 +1,14 @@
+name	cloud-init-datasource-configdrive
+version	26.2.1-r0
+description	Cloud-init ConfigDrive datasource
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5666
+installed-size	11498
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-configdrive-26.2.1-r0.apk
+checksum	Q1wpKRzt9YA6b3B9/VocbM2gQCsrw=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3

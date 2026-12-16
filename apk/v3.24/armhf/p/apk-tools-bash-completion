@@ -1,0 +1,12 @@
+name	apk-tools-bash-completion
+version	3.0.12-r0
+description	Bash completions for apk-tools
+url	https://gitlab.alpinelinux.org/alpine/apk-tools
+license	GPL-2.0-only
+size	3427
+installed-size	7516
+depends	
+origin	apk-tools
+repo	main
+file	apk-tools-bash-completion-3.0.12-r0.apk
+checksum	Q1Aq0ZtDBGtdyjlUlxHmvl6WDEpTA=

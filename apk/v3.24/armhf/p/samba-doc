@@ -1,0 +1,12 @@
+name	samba-doc
+version	4.23.14-r0
+description	Tools to access a server's filespace and printers via SMB (documentation)
+url	https://www.samba.org/
+license	GPL-3.0-or-later AND LGPL-3.0-or-later
+size	476696
+installed-size	463214
+depends	
+origin	samba
+repo	main
+file	samba-doc-4.23.14-r0.apk
+checksum	Q1zgBp5Adb0qcP+0biwsnWReaO8Ko=

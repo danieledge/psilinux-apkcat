@@ -1,0 +1,14 @@
+name	certbot-dns-luadns
+version	5.10.0-r0
+description	Official DNS provider integrations for certbot
+url	https://github.com/certbot/certbot
+license	Apache-2.0
+size	10080
+installed-size	20339
+depends	py3-dns-lexicon python3~3.14
+origin	certbot-dns
+repo	community
+file	certbot-dns-luadns-5.10.0-r0.apk
+checksum	Q1o09YnqhYdT6EsR2ufb9f6yKRrKE=
+dep	py3-dns-lexicon	py3-dns-lexicon
+dep	python3~3.14	python3

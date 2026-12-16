@@ -1,0 +1,12 @@
+name	openssl-dbg
+version	3.5.10-r0
+description	Toolkit for Transport Layer Security (TLS) (debug symbols)
+url	https://www.openssl.org/
+license	Apache-2.0
+size	9056890
+installed-size	21811368
+depends	!libcrypto3<3.5.10-r0 !libcrypto3>3.5.10-r0 !libssl3<3.5.10-r0 !libssl3>3.5.10-r0 !openssl-fips<3.5.10-r0 !openssl-fips>3.5.10-r0 !openssl<3.5.10-r0 !openssl>3.5.10-r0
+origin	openssl
+repo	main
+file	openssl-dbg-3.5.10-r0.apk
+checksum	Q1tFA8pmjVW/cFBV/3QqcNGL+91TE=

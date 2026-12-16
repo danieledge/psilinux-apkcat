@@ -1,0 +1,12 @@
+name	apache2-doc
+version	2.4.72-r0
+description	A high performance Unix-based HTTP server (documentation)
+url	https://httpd.apache.org/
+license	Apache-2.0
+size	6238602
+installed-size	24395050
+depends	
+origin	apache2
+repo	main
+file	apache2-doc-2.4.72-r0.apk
+checksum	Q1T7SfNOD6u5Gsxd3OQHThDYSCCb4=

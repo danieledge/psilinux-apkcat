@@ -1,0 +1,12 @@
+name	cloud-init-doc
+version	26.2.1-r0
+description	Cloud instance init scripts (documentation)
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	48743
+installed-size	104714
+depends	
+origin	cloud-init
+repo	community
+file	cloud-init-doc-26.2.1-r0.apk
+checksum	Q1yMlMUxUguyU8f5X0z7b16t2MKy4=

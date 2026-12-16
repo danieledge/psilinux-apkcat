@@ -1,0 +1,21 @@
+name	imagemagick-svg
+version	7.1.2.37-r0
+description	Collection of tools and libraries for many image formats (SVG support modules)
+url	https://imagemagick.org/
+license	ImageMagick
+size	35679
+installed-size	72196
+depends	so:libMagickCore-7.Q16HDRI.so.10 so:libc.musl-armhf.so.1 so:libcairo.so.2 so:libgcc_s.so.1 so:libgio-2.0.so.0 so:libglib-2.0.so.0 so:libgobject-2.0.so.0 so:librsvg-2.so.2 so:libxml2.so.2
+origin	imagemagick
+repo	community
+file	imagemagick-svg-7.1.2.37-r0.apk
+checksum	Q1vePar2kPB3ATpt7AJniD2y9+MQs=
+dep	so:libMagickCore-7.Q16HDRI.so.10	imagemagick-libs
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libcairo.so.2	cairo
+dep	so:libgcc_s.so.1	libgcc
+dep	so:libgio-2.0.so.0	glib
+dep	so:libglib-2.0.so.0	glib
+dep	so:libgobject-2.0.so.0	glib
+dep	so:librsvg-2.so.2	librsvg
+dep	so:libxml2.so.2	libxml2

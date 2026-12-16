@@ -1,0 +1,15 @@
+name	python3-idle
+version	3.14.11-r0
+description	IDE for Python3 using Tkinter
+url	https://www.python.org/
+license	PSF-2.0
+size	1197756
+installed-size	4180855
+depends	libssl3>=3.3.0 libexpat>=2.9.0 python3-tkinter~3.14.11
+origin	python3
+repo	main
+file	python3-idle-3.14.11-r0.apk
+checksum	Q1vytainSZ+RvKeEQSt/zaESO6yDY=
+dep	libssl3>=3.3.0	libssl3
+dep	libexpat>=2.9.0	libexpat
+dep	python3-tkinter~3.14.11	python3-tkinter

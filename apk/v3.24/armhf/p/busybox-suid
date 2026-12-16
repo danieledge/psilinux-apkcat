@@ -1,0 +1,14 @@
+name	busybox-suid
+version	1.37.0-r32
+description	suid binaries of Busybox
+url	https://busybox.net/
+license	GPL-2.0-only
+size	3805
+installed-size	5344
+depends	busybox=1.37.0-r32 so:libc.musl-armhf.so.1
+origin	busybox
+repo	main
+file	busybox-suid-1.37.0-r32.apk
+checksum	Q1RMAu583KvgoRxwJooteggkDmkDE=
+dep	busybox=1.37.0-r32	busybox
+dep	so:libc.musl-armhf.so.1	musl

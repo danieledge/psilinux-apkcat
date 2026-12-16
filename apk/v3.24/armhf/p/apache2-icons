@@ -1,0 +1,12 @@
+name	apache2-icons
+version	2.4.72-r0
+description	Apache Public Domain Icons
+url	https://httpd.apache.org/
+license	Apache-2.0
+size	153529
+installed-size	437452
+depends	
+origin	apache2
+repo	main
+file	apache2-icons-2.4.72-r0.apk
+checksum	Q1joaRv2Up2Fijo6Os1O/T4nRCAN0=

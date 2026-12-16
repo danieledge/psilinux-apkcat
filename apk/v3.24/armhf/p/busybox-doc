@@ -1,0 +1,12 @@
+name	busybox-doc
+version	1.37.0-r32
+description	Size optimized toolbox of many common UNIX utilities (documentation)
+url	https://busybox.net/
+license	GPL-2.0-only
+size	46529
+installed-size	47050
+depends	
+origin	busybox
+repo	main
+file	busybox-doc-1.37.0-r32.apk
+checksum	Q1vQ7X12m/ptQg+rd+NihlW+zhYYA=

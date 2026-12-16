@@ -1,0 +1,14 @@
+name	certbot-dns-digitalocean
+version	5.10.0-r0
+description	Official DNS provider integrations for certbot
+url	https://github.com/certbot/certbot
+license	Apache-2.0
+size	12257
+installed-size	32406
+depends	py3-digitalocean python3~3.14
+origin	certbot-dns
+repo	community
+file	certbot-dns-digitalocean-5.10.0-r0.apk
+checksum	Q1YQRPL7hx9AI1xnbJSxDOqPD2dG8=
+dep	py3-digitalocean	py3-digitalocean
+dep	python3~3.14	python3

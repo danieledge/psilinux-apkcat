@@ -1,0 +1,14 @@
+name	nginx-mod-http-cache-purge
+version	1.30.9-r0
+description	Nginx third-party module http-cache-purge (version 3.0.4)
+url	https://github.com/nginx-modules/ngx_cache_purge
+license	BSD-2-Clause
+size	13705
+installed-size	30362
+depends	nginx=1.30.9-r0 so:libc.musl-armhf.so.1
+origin	nginx
+repo	main
+file	nginx-mod-http-cache-purge-1.30.9-r0.apk
+checksum	Q1OOtiq9+ZScm6ghDWJhPpOJbOqH8=
+dep	nginx=1.30.9-r0	nginx
+dep	so:libc.musl-armhf.so.1	musl

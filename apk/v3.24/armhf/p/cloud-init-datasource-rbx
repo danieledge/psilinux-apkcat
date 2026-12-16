@@ -1,0 +1,14 @@
+name	cloud-init-datasource-rbx
+version	26.2.1-r0
+description	Cloud-init RbxCloud datasource
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	4524
+installed-size	8039
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-rbx-26.2.1-r0.apk
+checksum	Q1hN78mMl5kqtq06hDnhQGSl4Hzo4=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3
