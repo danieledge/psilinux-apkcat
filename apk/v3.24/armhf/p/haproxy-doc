@@ -1,0 +1,12 @@
+name	haproxy-doc
+version	3.4.10-r0
+description	A TCP/HTTP reverse proxy for high availability environments (documentation)
+url	https://www.haproxy.org/
+license	GPL-2.0-or-later WITH OpenSSL-Exception
+size	624048
+installed-size	2298777
+depends	
+origin	haproxy
+repo	main
+file	haproxy-doc-3.4.10-r0.apk
+checksum	Q1csA4+UGJxisbQ68TtpoiNzKzPCo=

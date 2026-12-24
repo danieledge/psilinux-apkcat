@@ -1,0 +1,13 @@
+name	kubectl-convert
+version	1.36.8-r0
+description	Kubernetes - kubectl-convert
+url	https://kubernetes.io/
+license	Apache-2.0
+size	18237520
+installed-size	63527332
+depends	kubectl
+origin	kubernetes
+repo	community
+file	kubectl-convert-1.36.8-r0.apk
+checksum	Q1IONpLtW5ged/Hay67XERLdODmaQ=
+dep	kubectl	kubectl

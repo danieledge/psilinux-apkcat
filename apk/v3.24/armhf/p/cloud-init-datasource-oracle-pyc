@@ -1,0 +1,14 @@
+name	cloud-init-datasource-oracle-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-oracle
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	14078
+installed-size	26443
+depends	cloud-init-datasource-oracle=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-oracle-pyc-26.2.1-r0.apk
+checksum	Q1Xjk0FXpzI4WgrntOkyUEnFU8880=
+dep	cloud-init-datasource-oracle=26.2.1-r0	cloud-init-datasource-oracle
+dep	python3~3.14	python3

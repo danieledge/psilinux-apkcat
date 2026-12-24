@@ -1,0 +1,14 @@
+name	proftpd-mod_site_misc
+version	1.3.9g-r0
+description	ProFTPd module: mod_site_misc
+url	https://github.com/proftpd/proftpd
+license	GPL-2.0-or-later
+size	11607
+installed-size	21909
+depends	proftpd so:libc.musl-armhf.so.1
+origin	proftpd
+repo	community
+file	proftpd-mod_site_misc-1.3.9g-r0.apk
+checksum	Q1CwewjQ4lfi/WXXo8VKGoKt3oD1I=
+dep	proftpd	proftpd
+dep	so:libc.musl-armhf.so.1	musl

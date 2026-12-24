@@ -1,0 +1,15 @@
+name	go
+version	1.26.12-r0
+description	Go programming language compiler
+url	https://go.dev/
+license	BSD-3-Clause
+size	51552366
+installed-size	172944160
+depends	binutils gcc musl-dev
+origin	go
+repo	community
+file	go-1.26.12-r0.apk
+checksum	Q1xQtwuERYCwjSWq15NyQIA+Nv/oI=
+dep	binutils	binutils
+dep	gcc	gcc
+dep	musl-dev	musl-dev

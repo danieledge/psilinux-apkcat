@@ -1,0 +1,12 @@
+name	archlinux-keyring
+version	20261204-r0
+description	Arch Linux PGP keyring
+url	https://gitlab.archlinux.org/archlinux/archlinux-keyring
+license	GPL-3.0-or-later
+size	1311119
+installed-size	1813286
+depends	
+origin	archlinux-keyring
+repo	community
+file	archlinux-keyring-20261204-r0.apk
+checksum	Q1kSlOoiEvoHZLFB00IWWGQUcoOeo=

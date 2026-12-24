@@ -1,0 +1,13 @@
+name	supercronic
+version	0.2.49-r2
+description	Cron for containers
+url	https://github.com/aptible/supercronic
+license	MIT
+size	3993924
+installed-size	10117036
+depends	so:libc.musl-armhf.so.1
+origin	supercronic
+repo	community
+file	supercronic-0.2.49-r2.apk
+checksum	Q1CScSgWQ8ocYkg+LftbphB/xdvQI=
+dep	so:libc.musl-armhf.so.1	musl

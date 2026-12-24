@@ -1,0 +1,12 @@
+name	tor-openrc
+version	0.4.9.18-r0
+description	Anonymous network connectivity (OpenRC init scripts)
+url	https://www.torproject.org/
+license	BSD-3-Clause AND GPL-3.0-only
+size	2957
+installed-size	2742
+depends	
+origin	tor
+repo	community
+file	tor-openrc-0.4.9.18-r0.apk
+checksum	Q1kbOBgjdo685Dg9njqMjqk+u0m00=

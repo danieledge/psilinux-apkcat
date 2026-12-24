@@ -1,0 +1,14 @@
+name	font-noto-ethiopic
+version	2026.12.01-r0
+description	Noto Sans Ethiopic and Serif Ethiopic fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	10395839
+installed-size	24599271
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-ethiopic-2026.12.01-r0.apk
+checksum	Q11OApuBD1vdH2EfcuupT9cCaOJJk=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

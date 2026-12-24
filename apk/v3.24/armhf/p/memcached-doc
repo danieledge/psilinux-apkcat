@@ -1,0 +1,12 @@
+name	memcached-doc
+version	1.6.47-r0
+description	Distributed memory object caching system (documentation)
+url	https://memcached.org/
+license	BSD-3-Clause
+size	4739
+installed-size	2972
+depends	
+origin	memcached
+repo	main
+file	memcached-doc-1.6.47-r0.apk
+checksum	Q1Cpo3W9p6d6TIqLF8ZZ3D/VyxPkA=

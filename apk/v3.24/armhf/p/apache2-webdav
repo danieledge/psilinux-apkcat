@@ -1,0 +1,14 @@
+name	apache2-webdav
+version	2.4.72-r0
+description	WebDAV support for the Apache HTTP Server
+url	https://httpd.apache.org/
+license	Apache-2.0
+size	69475
+installed-size	157346
+depends	apache2 so:libc.musl-armhf.so.1
+origin	apache2
+repo	main
+file	apache2-webdav-2.4.72-r0.apk
+checksum	Q1gsConByFsSpOg0xh3gwX1RIgxxU=
+dep	apache2	apache2
+dep	so:libc.musl-armhf.so.1	musl

@@ -1,0 +1,13 @@
+name	pmbootstrap-pyc
+version	3.13.1-r0
+description	Precompiled Python bytecode for pmbootstrap
+url	https://gitlab.nura.eco/nura/pmbootstrap
+license	GPL-3.0-or-later
+size	477459
+installed-size	1162006
+depends	python3~3.14
+origin	pmbootstrap
+repo	community
+file	pmbootstrap-pyc-3.13.1-r0.apk
+checksum	Q10M7PvKs4rt8udFAMLlDz4uiVuPQ=
+dep	python3~3.14	python3

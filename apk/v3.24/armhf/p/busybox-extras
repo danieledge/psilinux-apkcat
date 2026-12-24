@@ -1,0 +1,14 @@
+name	busybox-extras
+version	1.37.0-r35
+description	Additional binaries of Busybox
+url	https://busybox.net/
+license	GPL-2.0-only
+size	72726
+installed-size	129981
+depends	busybox=1.37.0-r35 so:libc.musl-armhf.so.1
+origin	busybox
+repo	main
+file	busybox-extras-1.37.0-r35.apk
+checksum	Q1XcAjKh6pk8XSgScoecPZmLYG7ZA=
+dep	busybox=1.37.0-r35	busybox
+dep	so:libc.musl-armhf.so.1	musl

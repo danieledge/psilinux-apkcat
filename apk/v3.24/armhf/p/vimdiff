@@ -1,0 +1,14 @@
+name	vimdiff
+version	9.2.1547-r0
+description	Improved vi-style text editor (diff view mode)
+url	https://www.vim.org/
+license	Vim
+size	1550
+installed-size	1
+depends	diffutils vim=9.2.1547-r0
+origin	vim
+repo	community
+file	vimdiff-9.2.1547-r0.apk
+checksum	Q1io4wFQoLW3UpCoPaplnRNYuyRmg=
+dep	diffutils	diffutils
+dep	vim=9.2.1547-r0	vim

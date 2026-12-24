@@ -1,0 +1,12 @@
+name	xz-doc
+version	5.8.5-r0
+description	Library and CLI tools for XZ and LZMA compressed files (documentation)
+url	https://tukaani.org/xz/
+license	GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
+size	32531
+installed-size	29195
+depends	
+origin	xz
+repo	main
+file	xz-doc-5.8.5-r0.apk
+checksum	Q1XHkdsvLjJAEK7cb37Lzm66eVVVo=

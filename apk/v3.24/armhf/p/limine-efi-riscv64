@@ -1,0 +1,12 @@
+name	limine-efi-riscv64
+version	12.12.0-r0
+description	Modern, secure, portable, multiprotocol bootloader and boot manager (riscv64 EFI image)
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	163773
+installed-size	290816
+depends	
+origin	limine
+repo	main
+file	limine-efi-riscv64-12.12.0-r0.apk
+checksum	Q18E4ILAjZIRFICyQpsIlj872Qi48=

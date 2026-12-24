@@ -1,0 +1,12 @@
+name	freerdp-doc
+version	3.33.1-r0
+description	FreeRDP client (documentation)
+url	https://www.freerdp.com/
+license	Apache-2.0
+size	30003
+installed-size	27470
+depends	
+origin	freerdp
+repo	community
+file	freerdp-doc-3.33.1-r0.apk
+checksum	Q1ayvcEdIVax7ELQAGT/IorbY/pfc=

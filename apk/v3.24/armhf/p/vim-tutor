@@ -1,0 +1,13 @@
+name	vim-tutor
+version	9.2.1547-r0
+description	Improved vi-style text editor (interactive tutorial)
+url	https://www.vim.org/
+license	Vim
+size	507919
+installed-size	1694946
+depends	vim=9.2.1547-r0
+origin	vim
+repo	community
+file	vim-tutor-9.2.1547-r0.apk
+checksum	Q1jSMpBeIkjD+s/ds+ZJYr6WZANM8=
+dep	vim=9.2.1547-r0	vim

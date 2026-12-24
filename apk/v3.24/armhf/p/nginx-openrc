@@ -1,0 +1,12 @@
+name	nginx-openrc
+version	1.30.9-r0
+description	HTTP and reverse proxy server (stable version) (OpenRC init scripts)
+url	https://www.nginx.org/
+license	BSD-2-Clause
+size	2754
+installed-size	2457
+depends	
+origin	nginx
+repo	main
+file	nginx-openrc-1.30.9-r0.apk
+checksum	Q1G8gZ10uuTMTTlkReb9UmTgTC4PA=

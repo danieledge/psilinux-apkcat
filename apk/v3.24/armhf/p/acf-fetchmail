@@ -1,0 +1,14 @@
+name	acf-fetchmail
+version	0.9.2-r0
+description	Web-based system administration interface for fetchmail
+url	https://gitlab.alpinelinux.org/acf/acf-fetchmail
+license	GPL-2.0-only
+size	8685
+installed-size	28575
+depends	acf-core fetchmail
+origin	acf-fetchmail
+repo	community
+file	acf-fetchmail-0.9.2-r0.apk
+checksum	Q1gTEtUNeYz0XjKdqliG8VQbQZDNU=
+dep	acf-core	acf-core
+dep	fetchmail	fetchmail

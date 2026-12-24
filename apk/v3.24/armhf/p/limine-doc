@@ -1,0 +1,12 @@
+name	limine-doc
+version	12.12.0-r0
+description	Modern, secure, portable, multiprotocol bootloader and boot manager (documentation)
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	34548
+installed-size	103772
+depends	
+origin	limine
+repo	main
+file	limine-doc-12.12.0-r0.apk
+checksum	Q1W36jUORdZng99cMJhsK3VnlDR7o=

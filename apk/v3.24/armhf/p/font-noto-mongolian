@@ -1,0 +1,14 @@
+name	font-noto-mongolian
+version	2026.12.01-r0
+description	Noto Sans Mongolian font
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	121430
+installed-size	360988
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-mongolian-2026.12.01-r0.apk
+checksum	Q1RTTRwEBD9nhnarTZ8rManB5TwrA=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

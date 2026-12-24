@@ -1,0 +1,16 @@
+name	dbus-x11
+version	1.16.6-r0
+description	X11 add-ons for D-BUS
+url	https://www.freedesktop.org/Software/dbus
+license	AFL-2.1 OR GPL-2.0-or-later
+size	11086
+installed-size	21788
+depends	dbus=1.16.6-r0 so:libX11.so.6 so:libc.musl-armhf.so.1 so:libdbus-1.so.3
+origin	dbus
+repo	main
+file	dbus-x11-1.16.6-r0.apk
+checksum	Q106cV04MdS3X7o0grxNi5lI2iNeg=
+dep	dbus=1.16.6-r0	dbus
+dep	so:libX11.so.6	libx11
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libdbus-1.so.3	dbus-libs

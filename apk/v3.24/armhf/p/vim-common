@@ -1,0 +1,12 @@
+name	vim-common
+version	9.2.1547-r0
+description	Improved vi-style text editor (common files)
+url	https://www.vim.org/
+license	Vim
+size	8508813
+installed-size	28005030
+depends	
+origin	vim
+repo	community
+file	vim-common-9.2.1547-r0.apk
+checksum	Q1OXV1A7rMD8EQCe9o1JhnUHIK8SQ=

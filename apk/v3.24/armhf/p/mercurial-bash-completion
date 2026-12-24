@@ -1,0 +1,12 @@
+name	mercurial-bash-completion
+version	7.2.6-r0
+description	Bash completions for mercurial
+url	https://www.mercurial-scm.org/
+license	GPL-2.0-or-later
+size	5596
+installed-size	15235
+depends	
+origin	mercurial
+repo	community
+file	mercurial-bash-completion-7.2.6-r0.apk
+checksum	Q1flqiVVlJUJUI4bWiLNWVc2M2BKM=

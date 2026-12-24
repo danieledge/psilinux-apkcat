@@ -1,0 +1,12 @@
+name	limine-efi-loongarch64
+version	12.12.0-r0
+description	Modern, secure, portable, multiprotocol bootloader and boot manager (loongarch64 EFI image)
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	160820
+installed-size	335872
+depends	
+origin	limine
+repo	main
+file	limine-efi-loongarch64-12.12.0-r0.apk
+checksum	Q1+1hk3ppti3Y3Sop2mB7XH/YoW5M=

@@ -1,0 +1,14 @@
+name	font-noto-vithkuqi
+version	2026.12.01-r0
+description	Noto Serif and Sans Vithkuqi fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	76161
+installed-size	149969
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-vithkuqi-2026.12.01-r0.apk
+checksum	Q1nX5klKcxIIyBF9ljI1jV5RIec60=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

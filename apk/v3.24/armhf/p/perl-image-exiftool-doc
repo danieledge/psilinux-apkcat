@@ -1,0 +1,12 @@
+name	perl-image-exiftool-doc
+version	13.68-r0
+description	Perl module for editing exif metadata in files (documentation)
+url	https://exiftool.org/
+license	Artistic-1.0-Perl GPL-1.0-or-later
+size	786973
+installed-size	774901
+depends	
+origin	perl-image-exiftool
+repo	community
+file	perl-image-exiftool-doc-13.68-r0.apk
+checksum	Q1fq2iJJYq2Xe8YxqyDw9qFGXAVzE=

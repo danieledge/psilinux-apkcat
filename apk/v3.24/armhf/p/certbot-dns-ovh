@@ -1,0 +1,14 @@
+name	certbot-dns-ovh
+version	5.12.1-r0
+description	Official DNS provider integrations for certbot
+url	https://github.com/certbot/certbot
+license	Apache-2.0
+size	10523
+installed-size	21978
+depends	py3-dns-lexicon python3~3.14
+origin	certbot-dns
+repo	community
+file	certbot-dns-ovh-5.12.1-r0.apk
+checksum	Q11Ods4PyrhKjMTXG3mc5uDnfW5Ho=
+dep	py3-dns-lexicon	py3-dns-lexicon
+dep	python3~3.14	python3

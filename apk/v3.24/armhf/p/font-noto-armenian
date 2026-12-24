@@ -1,0 +1,14 @@
+name	font-noto-armenian
+version	2026.12.01-r0
+description	Noto Sans Armenian and Serif Armenian fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	959782
+installed-size	2229207
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-armenian-2026.12.01-r0.apk
+checksum	Q1Hmh7UZ7/wSxtNc5wBVfBEnRw7/c=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

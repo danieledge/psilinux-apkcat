@@ -1,0 +1,12 @@
+name	dovecot-doc
+version	2.4.5-r1
+description	IMAP and POP3 server (documentation)
+url	https://www.dovecot.org/
+license	MIT AND LGPL-2.1-or-later
+size	167987
+installed-size	243266
+depends	
+origin	dovecot
+repo	main
+file	dovecot-doc-2.4.5-r1.apk
+checksum	Q1s0bFQda2OmfkFN8JmFrQnGg8WD4=

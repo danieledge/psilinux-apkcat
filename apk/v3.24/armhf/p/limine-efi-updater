@@ -1,0 +1,13 @@
+name	limine-efi-updater
+version	12.12.0-r0
+description	Limine auto-updater for EFI payload
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	3407
+installed-size	3375
+depends	/bin/sh
+origin	limine
+repo	main
+file	limine-efi-updater-12.12.0-r0.apk
+checksum	Q1vv0f/uY/O15tyzqKnWtndhwiFRs=
+dep	/bin/sh	busybox-binsh

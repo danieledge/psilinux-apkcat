@@ -1,0 +1,13 @@
+name	zfs-src
+version	2.4.5-r0
+description	ZFS for Linux (sources, AKMS)
+url	https://zfsonlinux.org
+license	CDDL-1.0
+size	35276608
+installed-size	63451146
+depends	akms
+origin	zfs-src
+repo	community
+file	zfs-src-2.4.5-r0.apk
+checksum	Q1OfgaBf8S+7AFv3YTHCgCHDv4UAs=
+dep	akms	akms

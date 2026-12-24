@@ -1,0 +1,13 @@
+name	spamassassin-client
+version	4.0.3-r0
+description	SpamAssassin client
+url	https://metacpan.org/pod/Mail::SpamAssassin
+license	Apache-2.0
+size	19676
+installed-size	38652
+depends	so:libc.musl-armhf.so.1
+origin	spamassassin
+repo	main
+file	spamassassin-client-4.0.3-r0.apk
+checksum	Q1dwRZ9mYZRcd/jSbhPN8RTy5R5JA=
+dep	so:libc.musl-armhf.so.1	musl

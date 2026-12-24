@@ -1,0 +1,13 @@
+name	kubelet-openrc
+version	1.36.8-r0
+description	Kubernetes - kubelet (OpenRC init scripts)
+url	https://kubernetes.io/
+license	Apache-2.0
+size	2075
+installed-size	782
+depends	openrc
+origin	kubernetes
+repo	community
+file	kubelet-openrc-1.36.8-r0.apk
+checksum	Q1xZ5XSjBbMKk/L2baYwSNRbi1yrU=
+dep	openrc	openrc

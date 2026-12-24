@@ -1,0 +1,13 @@
+name	openssl-libs-static
+version	3.5.10-r0
+description	Toolkit for Transport Layer Security (TLS) (static library)
+url	https://www.openssl.org/
+license	Apache-2.0
+size	12338970
+installed-size	30844986
+depends	openssl-dev
+origin	openssl
+repo	main
+file	openssl-libs-static-3.5.10-r0.apk
+checksum	Q1fXcx8xZ9GzA2hVB1XuZP2/LSDoc=
+dep	openssl-dev	openssl-dev

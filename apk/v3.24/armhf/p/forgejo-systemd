@@ -1,0 +1,12 @@
+name	forgejo-systemd
+version	15.0.15-r0
+description	Self-hosted Git service written in Go (systemd files)
+url	https://forgejo.org
+license	GPL-3.0-or-later
+size	2849
+installed-size	2500
+depends	
+origin	forgejo
+repo	community
+file	forgejo-systemd-15.0.15-r0.apk
+checksum	Q1ImQZtkwtO58A3DdvMxCe9grvqKU=

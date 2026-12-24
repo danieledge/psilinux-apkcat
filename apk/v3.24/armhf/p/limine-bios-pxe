@@ -1,0 +1,13 @@
+name	limine-bios-pxe
+version	12.12.0-r0
+description	Modern, secure, portable, multiprotocol bootloader and boot manager (BIOS PXE executable)
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	27716
+installed-size	25988
+depends	limine-bios=12.12.0-r0
+origin	limine
+repo	main
+file	limine-bios-pxe-12.12.0-r0.apk
+checksum	Q1xsh9vqQr1vkVzCj1MlCsMhExE9I=
+dep	limine-bios=12.12.0-r0	limine-bios

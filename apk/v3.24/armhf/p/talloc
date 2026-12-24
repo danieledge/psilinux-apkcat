@@ -1,0 +1,13 @@
+name	talloc
+version	2.6.0-r0
+description	Memory pool management library
+url	https://talloc.samba.org
+license	LGPL-3.0-or-later
+size	17655
+installed-size	38120
+depends	so:libc.musl-armhf.so.1
+origin	talloc
+repo	main
+file	talloc-2.6.0-r0.apk
+checksum	Q18HMKDJ3mxXSSKi6IXu6z+dobrMQ=
+dep	so:libc.musl-armhf.so.1	musl

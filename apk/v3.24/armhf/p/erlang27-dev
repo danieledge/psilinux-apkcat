@@ -1,0 +1,13 @@
+name	erlang27-dev
+version	27.3.4.20-r0
+description	General-purpose programming language and runtime environment, version 27 (development files)
+url	https://www.erlang.org/
+license	Apache-2.0
+size	745591
+installed-size	3325637
+depends	erlang27=27.3.4.20-r0
+origin	erlang27
+repo	community
+file	erlang27-dev-27.3.4.20-r0.apk
+checksum	Q1N1CXNC+wyUX3hbjL2x4xilydU7Y=
+dep	erlang27=27.3.4.20-r0	erlang27

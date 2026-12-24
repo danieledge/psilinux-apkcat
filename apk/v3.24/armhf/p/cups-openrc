@@ -1,0 +1,12 @@
+name	cups-openrc
+version	2.4.21-r0
+description	The CUPS Printing System (OpenRC init scripts)
+url	https://github.com/OpenPrinting/cups/
+license	Apache-2.0
+size	1992
+installed-size	843
+depends	
+origin	cups
+repo	main
+file	cups-openrc-2.4.21-r0.apk
+checksum	Q1xZ9Vl87/A8rJmQ5S9aGTfYK3u9Y=

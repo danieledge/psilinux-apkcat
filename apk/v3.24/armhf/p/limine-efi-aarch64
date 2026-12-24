@@ -1,0 +1,12 @@
+name	limine-efi-aarch64
+version	12.12.0-r0
+description	Modern, secure, portable, multiprotocol bootloader and boot manager (aarch64 EFI image)
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	155272
+installed-size	319488
+depends	
+origin	limine
+repo	main
+file	limine-efi-aarch64-12.12.0-r0.apk
+checksum	Q10C1on6t89PVgoU3ZhBetPJUf0EU=

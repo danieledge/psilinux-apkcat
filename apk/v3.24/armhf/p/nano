@@ -1,0 +1,14 @@
+name	nano
+version	9.4-r0
+description	Enhanced clone of the Pico text editor
+url	https://www.nano-editor.org/
+license	GPL-3.0-or-later
+size	162726
+installed-size	320227
+depends	so:libc.musl-armhf.so.1 so:libncursesw.so.6
+origin	nano
+repo	main
+file	nano-9.4-r0.apk
+checksum	Q1VtnsFkUjLLf7oT+qLlVxo2WxfvU=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libncursesw.so.6	libncursesw
