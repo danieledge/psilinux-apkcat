@@ -1,0 +1,12 @@
+name	xfsprogs-doc
+version	7.0.1-r1
+description	XFS filesystem utilities (documentation)
+url	https://xfs.org/index.php/Main_Page
+license	LGPL-2.1-or-later
+size	192417
+installed-size	184957
+depends	
+origin	xfsprogs
+repo	main
+file	xfsprogs-doc-7.0.1-r1.apk
+checksum	Q1b0Dsl1gQe61siO6R9srS5elMCEw=

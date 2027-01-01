@@ -1,0 +1,13 @@
+name	musl-dev
+version	1.2.6-r5
+description	the musl c library (libc) implementation (development files)
+url	https://musl.libc.org/
+license	MIT
+size	2336386
+installed-size	8582106
+depends	musl=1.2.6-r5
+origin	musl
+repo	main
+file	musl-dev-1.2.6-r5.apk
+checksum	Q17Gq3UpagvRA67BsPgCXabDqikXI=
+dep	musl=1.2.6-r5	musl

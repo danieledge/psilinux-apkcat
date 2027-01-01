@@ -1,0 +1,17 @@
+name	forgejo
+version	15.0.15-r0
+description	Self-hosted Git service written in Go
+url	https://forgejo.org
+license	GPL-3.0-or-later
+size	47306160
+installed-size	118147326
+depends	git git-lfs gnupg /bin/sh so:libc.musl-armhf.so.1
+origin	forgejo
+repo	community
+file	forgejo-15.0.15-r0.apk
+checksum	Q1lnOV0VTnuKHBJSMUuthmhCGJjwQ=
+dep	git	git
+dep	git-lfs	git-lfs
+dep	gnupg	gnupg
+dep	/bin/sh	busybox-binsh
+dep	so:libc.musl-armhf.so.1	musl

@@ -1,0 +1,12 @@
+name	proftpd-lang
+version	1.3.9g-r0
+description	Languages for package proftpd
+url	https://github.com/proftpd/proftpd
+license	GPL-2.0-or-later
+size	55742
+installed-size	176909
+depends	
+origin	proftpd
+repo	community
+file	proftpd-lang-1.3.9g-r0.apk
+checksum	Q1QcSMT5Etwju86gtKmvdrNh6pAnI=

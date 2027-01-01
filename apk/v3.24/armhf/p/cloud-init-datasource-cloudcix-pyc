@@ -1,0 +1,14 @@
+name	cloud-init-datasource-cloudcix-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-cloudcix
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5993
+installed-size	8067
+depends	cloud-init-datasource-cloudcix=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-cloudcix-pyc-26.2.1-r0.apk
+checksum	Q11U0bUUeI+wDIMKbN2jtZtcmoacE=
+dep	cloud-init-datasource-cloudcix=26.2.1-r0	cloud-init-datasource-cloudcix
+dep	python3~3.14	python3

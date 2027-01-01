@@ -1,0 +1,12 @@
+name	kube-scheduler
+version	1.36.8-r0
+description	Kubernetes - kube-scheduler
+url	https://kubernetes.io/
+license	Apache-2.0
+size	16050811
+installed-size	51267948
+depends	
+origin	kubernetes
+repo	community
+file	kube-scheduler-1.36.8-r0.apk
+checksum	Q1WXxV8bTjQBb2H5q81AiBmCVB/GQ=

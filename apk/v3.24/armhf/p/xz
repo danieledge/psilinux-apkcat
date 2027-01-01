@@ -1,0 +1,14 @@
+name	xz
+version	5.8.5-r0
+description	Library and CLI tools for XZ and LZMA compressed files
+url	https://tukaani.org/xz/
+license	GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later
+size	65392
+installed-size	147298
+depends	so:libc.musl-armhf.so.1 so:liblzma.so.5
+origin	xz
+repo	main
+file	xz-5.8.5-r0.apk
+checksum	Q1BovUFU8/j+rvpVnuSDue5iGu6V8=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:liblzma.so.5	xz-libs

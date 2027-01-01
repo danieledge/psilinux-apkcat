@@ -1,0 +1,15 @@
+name	apache2-lua
+version	2.4.72-r0
+description	Lua support for the Apache HTTP server
+url	https://httpd.apache.org/
+license	Apache-2.0
+size	44399
+installed-size	107845
+depends	apache2 so:libc.musl-armhf.so.1 so:liblua.so.5
+origin	apache2
+repo	main
+file	apache2-lua-2.4.72-r0.apk
+checksum	Q1JyJvWNTuI+W76VgNt873j1P88Ds=
+dep	apache2	apache2
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:liblua.so.5	lua5.1-libs

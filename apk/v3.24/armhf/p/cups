@@ -1,0 +1,27 @@
+name	cups
+version	2.4.21-r0
+description	The CUPS Printing System
+url	https://github.com/OpenPrinting/cups/
+license	Apache-2.0
+size	845480
+installed-size	1906131
+depends	cups-client poppler-utils openssl dbus /bin/sh cups-client=2.4.21-r0 so:libavahi-client.so.3 so:libavahi-common.so.3 so:libc.musl-armhf.so.1 so:libcups.so.2 so:libdbus-1.so.3 so:libgcc_s.so.1 so:libpaper.so.2 so:libstdc++.so.6 so:libusb-1.0.so.0
+origin	cups
+repo	main
+file	cups-2.4.21-r0.apk
+checksum	Q1jEz1vB59TgZAAG/a4pCgkt06MeQ=
+dep	cups-client	cups-client
+dep	poppler-utils	poppler-utils
+dep	openssl	openssl
+dep	dbus	dbus
+dep	/bin/sh	busybox-binsh
+dep	cups-client=2.4.21-r0	cups-client
+dep	so:libavahi-client.so.3	avahi-libs
+dep	so:libavahi-common.so.3	avahi-libs
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libcups.so.2	cups-libs
+dep	so:libdbus-1.so.3	dbus-libs
+dep	so:libgcc_s.so.1	libgcc
+dep	so:libpaper.so.2	libpaper
+dep	so:libstdc++.so.6	libstdc++
+dep	so:libusb-1.0.so.0	libusb

@@ -1,0 +1,12 @@
+name	pgpool-doc
+version	4.6.8-r0
+description	A connection pooling/replication server for PostgreSQL (documentation)
+url	https://www.pgpool.net/
+license	custom
+size	19973
+installed-size	80925
+depends	
+origin	pgpool
+repo	main
+file	pgpool-doc-4.6.8-r0.apk
+checksum	Q1gNu5ry3q+7kTd/ug7vULlIMBmpY=

@@ -1,0 +1,12 @@
+name	newsboat-fish-completion
+version	2.45.1-r0
+description	Fish completions for newsboat
+url	https://newsboat.org/
+license	MIT
+size	2225
+installed-size	1802
+depends	
+origin	newsboat
+repo	community
+file	newsboat-fish-completion-2.45.1-r0.apk
+checksum	Q1u/e4pORl1hUfpDPkC4yj7zFmEu0=

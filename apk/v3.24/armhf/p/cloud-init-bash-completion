@@ -1,0 +1,12 @@
+name	cloud-init-bash-completion
+version	26.2.1-r0
+description	Bash completions for cloud-init
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	2381
+installed-size	3314
+depends	
+origin	cloud-init
+repo	community
+file	cloud-init-bash-completion-26.2.1-r0.apk
+checksum	Q1OoQJeDoI2Hn5EWzaDjPvn4oVKVs=

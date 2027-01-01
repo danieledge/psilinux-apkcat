@@ -1,0 +1,14 @@
+name	cloud-init-datasource-lxd-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-lxd
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	12601
+installed-size	23695
+depends	cloud-init-datasource-lxd=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-lxd-pyc-26.2.1-r0.apk
+checksum	Q1kiAGVHaB+OKIfMAPIIheuh0J2jY=
+dep	cloud-init-datasource-lxd=26.2.1-r0	cloud-init-datasource-lxd
+dep	python3~3.14	python3

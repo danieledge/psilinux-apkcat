@@ -1,0 +1,14 @@
+name	cloud-init-datasource-cloudstack-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-cloudstack
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	10282
+installed-size	18111
+depends	cloud-init-datasource-cloudstack=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-cloudstack-pyc-26.2.1-r0.apk
+checksum	Q1qBb3xPZqVKOZibSSFFKMbQKotEA=
+dep	cloud-init-datasource-cloudstack=26.2.1-r0	cloud-init-datasource-cloudstack
+dep	python3~3.14	python3

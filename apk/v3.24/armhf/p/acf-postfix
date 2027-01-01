@@ -1,0 +1,14 @@
+name	acf-postfix
+version	0.10.1-r0
+description	Web-based system administration interface for postfix
+url	https://gitlab.alpinelinux.org/acf/acf-postfix
+license	GPL-2.0-only
+size	5726
+installed-size	12263
+depends	acf-core postfix
+origin	acf-postfix
+repo	main
+file	acf-postfix-0.10.1-r0.apk
+checksum	Q1Jd4+A6HMHrGQCYROGeJ4UIFHmY4=
+dep	acf-core	acf-core
+dep	postfix	postfix

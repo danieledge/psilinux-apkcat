@@ -1,0 +1,14 @@
+name	python3-pyc
+version	3.14.11-r0
+description	High-level scripting language (install .pyc cache files)
+url	https://www.python.org/
+license	PSF-2.0
+size	1317
+installed-size	0
+depends	python3-pycache-pyc0=3.14.11-r0 pyc
+origin	python3
+repo	main
+file	python3-pyc-3.14.11-r0.apk
+checksum	Q1DVx847IgUINTgrk2WAi93Pb9ja0=
+dep	python3-pycache-pyc0=3.14.11-r0	python3-pycache-pyc0
+dep	pyc	pyc

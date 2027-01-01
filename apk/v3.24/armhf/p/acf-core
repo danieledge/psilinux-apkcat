@@ -1,0 +1,22 @@
+name	acf-core
+version	0.24.2-r0
+description	Web-based system administration interface framework
+url	https://gitlab.alpinelinux.org/acf/acf-core
+license	GPL-2.0-only
+size	48228
+installed-size	170429
+depends	acf-jquery acf-lib acf-skins haserl-lua5.4 lua5.4 lua5.4-posix lua5.4-md5 lua-json4 lua5.4-subprocess /bin/sh
+origin	acf-core
+repo	main
+file	acf-core-0.24.2-r0.apk
+checksum	Q1sR5kFkDfgbTZLZ0zGhiuiwJtw/Y=
+dep	acf-jquery	acf-jquery
+dep	acf-lib	acf-lib
+dep	acf-skins	acf-skins
+dep	haserl-lua5.4	haserl-lua5.4
+dep	lua5.4	lua5.4
+dep	lua5.4-posix	lua5.4-posix
+dep	lua5.4-md5	lua5.4-md5
+dep	lua-json4	lua-json4
+dep	lua5.4-subprocess	lua5.4-subprocess
+dep	/bin/sh	busybox-binsh

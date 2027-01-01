@@ -1,0 +1,13 @@
+name	openvpn-dev
+version	2.7.10-r0
+description	Robust, and highly configurable VPN (Virtual Private Network) (development files)
+url	https://openvpn.net/
+license	GPL-2.0-only WITH openvpn-openssl-exception
+size	9387
+installed-size	31942
+depends	openssl-dev
+origin	openvpn
+repo	main
+file	openvpn-dev-2.7.10-r0.apk
+checksum	Q1keUEtZlCc8lmE8gxfwLb80urcs0=
+dep	openssl-dev	openssl-dev

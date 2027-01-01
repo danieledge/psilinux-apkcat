@@ -1,0 +1,12 @@
+name	cloud-init-openrc
+version	26.2.1-r0
+description	Cloud instance init scripts (OpenRC init scripts)
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	2513
+installed-size	3125
+depends	
+origin	cloud-init
+repo	community
+file	cloud-init-openrc-26.2.1-r0.apk
+checksum	Q1GctEWdwg/us4FbC45G6cpAcs/4s=

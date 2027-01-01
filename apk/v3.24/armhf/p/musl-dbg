@@ -1,0 +1,12 @@
+name	musl-dbg
+version	1.2.6-r5
+description	the musl c library (libc) implementation (debug symbols)
+url	https://musl.libc.org/
+license	MIT
+size	1033214
+installed-size	2952860
+depends	!musl<1.2.6-r5 !musl>1.2.6-r5
+origin	musl
+repo	main
+file	musl-dbg-1.2.6-r5.apk
+checksum	Q1mOoyWYxcGpZNSWDoamG5b/0cLnc=

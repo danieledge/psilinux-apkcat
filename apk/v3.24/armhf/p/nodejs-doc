@@ -1,0 +1,12 @@
+name	nodejs-doc
+version	24.24.0-r0
+description	JavaScript runtime built on V8 engine - LTS version (documentation)
+url	https://nodejs.org/
+license	MIT
+size	23074
+installed-size	39331
+depends	
+origin	nodejs
+repo	main
+file	nodejs-doc-24.24.0-r0.apk
+checksum	Q1G8NEF6/cT3gEPUhlxTshSgrtr3E=

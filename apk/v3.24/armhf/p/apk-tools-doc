@@ -1,0 +1,12 @@
+name	apk-tools-doc
+version	3.0.15-r0
+description	Alpine Package Keeper - package manager for alpine (documentation)
+url	https://gitlab.alpinelinux.org/alpine/apk-tools
+license	GPL-2.0-only
+size	48285
+installed-size	43604
+depends	
+origin	apk-tools
+repo	main
+file	apk-tools-doc-3.0.15-r0.apk
+checksum	Q1ooLIUtkuGPN+xorEMu/ON4Od//I=

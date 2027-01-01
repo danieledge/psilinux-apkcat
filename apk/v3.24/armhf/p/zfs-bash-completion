@@ -1,0 +1,12 @@
+name	zfs-bash-completion
+version	2.4.5-r0
+description	Bash completions for zfs
+url	https://openzfs.org
+license	CDDL-1.0
+size	5205
+installed-size	30300
+depends	
+origin	zfs
+repo	main
+file	zfs-bash-completion-2.4.5-r0.apk
+checksum	Q1BIb9yftSHxzNxyr42bTdirwZg6U=

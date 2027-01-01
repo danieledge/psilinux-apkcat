@@ -1,0 +1,12 @@
+name	openssl-doc
+version	3.5.10-r0
+description	Toolkit for Transport Layer Security (TLS) (documentation)
+url	https://www.openssl.org/
+license	Apache-2.0
+size	4773461
+installed-size	10121107
+depends	
+origin	openssl
+repo	main
+file	openssl-doc-3.5.10-r0.apk
+checksum	Q1jGbkMkIeeQCi1PC3N4+vmM/Isj4=

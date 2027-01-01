@@ -1,0 +1,14 @@
+name	font-noto-mende-kikakui
+version	2026.12.01-r0
+description	Noto Sans Mende Kikakui font
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	20021
+installed-size	35432
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-mende-kikakui-2026.12.01-r0.apk
+checksum	Q174eo67cUhVMHaVZYSd9qcFhP7Gw=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

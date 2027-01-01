@@ -1,0 +1,12 @@
+name	nano-doc
+version	9.4-r0
+description	Enhanced clone of the Pico text editor (documentation)
+url	https://www.nano-editor.org/
+license	GPL-3.0-or-later
+size	88753
+installed-size	255289
+depends	
+origin	nano
+repo	main
+file	nano-doc-9.4-r0.apk
+checksum	Q1ChbeqFOZCsk7xT+9Lqfisk1DCew=

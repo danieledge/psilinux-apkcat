@@ -1,0 +1,15 @@
+name	libffi-dev
+version	3.8.3-r0
+description	portable, high level programming interface to various calling conventions. (development files)
+url	https://sourceware.org/libffi/
+license	MIT
+size	88160
+installed-size	202474
+depends	linux-headers libffi=3.8.3-r0 pkgconfig
+origin	libffi
+repo	main
+file	libffi-dev-3.8.3-r0.apk
+checksum	Q1qAifQoJWR5dOFGpUiwgsjJZ4FA8=
+dep	linux-headers	linux-headers
+dep	libffi=3.8.3-r0	libffi
+dep	pkgconfig	pkgconf

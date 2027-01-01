@@ -1,0 +1,12 @@
+name	newsraft-doc
+version	0.39-r0
+description	Feed reader with text-based user interface (documentation)
+url	https://codeberg.org/newsraft/newsraft
+license	ISC
+size	12852
+installed-size	11187
+depends	
+origin	newsraft
+repo	community
+file	newsraft-doc-0.39-r0.apk
+checksum	Q1eNL4TTEg//BLGrbdjRvvslQFbFo=

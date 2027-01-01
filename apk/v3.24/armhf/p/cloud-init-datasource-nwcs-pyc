@@ -1,0 +1,14 @@
+name	cloud-init-datasource-nwcs-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-nwcs
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5663
+installed-size	7343
+depends	cloud-init-datasource-nwcs=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-nwcs-pyc-26.2.1-r0.apk
+checksum	Q1sF5QRrocqVAj4+pJRpKV6iUahFs=
+dep	cloud-init-datasource-nwcs=26.2.1-r0	cloud-init-datasource-nwcs
+dep	python3~3.14	python3

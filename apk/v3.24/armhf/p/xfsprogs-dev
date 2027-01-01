@@ -1,0 +1,13 @@
+name	xfsprogs-dev
+version	7.0.1-r1
+description	XFS filesystem utilities (development files)
+url	https://xfs.org/index.php/Main_Page
+license	LGPL-2.1-or-later
+size	107270
+installed-size	276241
+depends	xfsprogs-libs=7.0.1-r1
+origin	xfsprogs
+repo	main
+file	xfsprogs-dev-7.0.1-r1.apk
+checksum	Q1WkzpHPypCDOvQ1J21NQuOX5yM7o=
+dep	xfsprogs-libs=7.0.1-r1	xfsprogs-libs

@@ -1,0 +1,14 @@
+name	font-noto-nushu
+version	2026.12.01-r0
+description	Noto Sans Nushu and Traditional Nushu fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	268981
+installed-size	432787
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-nushu-2026.12.01-r0.apk
+checksum	Q1atW2KOsx1pj/NJQysrrdJtNPKUc=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

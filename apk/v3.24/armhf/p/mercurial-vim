@@ -1,0 +1,12 @@
+name	mercurial-vim
+version	7.2.6-r0
+description	Vim syntax for mercurial
+url	https://www.mercurial-scm.org/
+license	GPL-2.0-or-later
+size	2799
+installed-size	2274
+depends	
+origin	mercurial
+repo	community
+file	mercurial-vim-7.2.6-r0.apk
+checksum	Q1wOg0wXj8a7D2E4rva1JSQn9JzV0=

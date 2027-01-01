@@ -1,0 +1,12 @@
+name	talloc-doc
+version	2.6.0-r0
+description	Memory pool management library (documentation)
+url	https://talloc.samba.org
+license	LGPL-3.0-or-later
+size	9326
+installed-size	7550
+depends	
+origin	talloc
+repo	main
+file	talloc-doc-2.6.0-r0.apk
+checksum	Q1GfMYqESvyxC1CNkFfXPJsByyiLQ=

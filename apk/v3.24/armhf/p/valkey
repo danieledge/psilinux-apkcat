@@ -1,0 +1,15 @@
+name	valkey
+version	9.0.9-r0
+description	Open source high-performance key/value datastore (fork of Redis)
+url	https://valkey.io/
+license	BSD-3-Clause AND BSD-2-Clause AND MIT
+size	1377726
+installed-size	3039711
+depends	/bin/sh so:libc.musl-armhf.so.1 so:libgcc_s.so.1
+origin	valkey
+repo	main
+file	valkey-9.0.9-r0.apk
+checksum	Q1o4UGodI6jA9Knra5HXx/FgKbR2M=
+dep	/bin/sh	busybox-binsh
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libgcc_s.so.1	libgcc

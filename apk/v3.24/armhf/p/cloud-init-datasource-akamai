@@ -1,0 +1,14 @@
+name	cloud-init-datasource-akamai
+version	26.2.1-r0
+description	Cloud-init Akamai datasource
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5229
+installed-size	12960
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-akamai-26.2.1-r0.apk
+checksum	Q147QGH3ry9RE+EDR1nLQLz5RAAv0=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3

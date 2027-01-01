@@ -1,0 +1,16 @@
+name	dovecot-submissiond
+version	2.4.5-r1
+description	IMAP and POP3 server (mail submission agent)
+url	https://www.dovecot.org/
+license	MIT AND LGPL-2.1-or-later
+size	39220
+installed-size	87534
+depends	dovecot=2.4.5-r1 so:libc.musl-armhf.so.1 so:libdovecot-storage.so.0 so:libdovecot.so.0
+origin	dovecot
+repo	main
+file	dovecot-submissiond-2.4.5-r1.apk
+checksum	Q1FWPgluqRo3fZk/xiOVmL34Juq0M=
+dep	dovecot=2.4.5-r1	dovecot
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libdovecot-storage.so.0	dovecot
+dep	so:libdovecot.so.0	dovecot

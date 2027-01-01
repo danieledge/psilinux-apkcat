@@ -1,0 +1,15 @@
+name	talloc-dev
+version	2.6.0-r0
+description	Memory pool management library (development files)
+url	https://talloc.samba.org
+license	LGPL-3.0-or-later
+size	18176
+installed-size	73871
+depends	py3-talloc=2.6.0-r0 talloc=2.6.0-r0 pkgconfig
+origin	talloc
+repo	main
+file	talloc-dev-2.6.0-r0.apk
+checksum	Q1nZkfwqjQ/7DoGRbyObN037Uoiis=
+dep	py3-talloc=2.6.0-r0	py3-talloc
+dep	talloc=2.6.0-r0	talloc
+dep	pkgconfig	pkgconf

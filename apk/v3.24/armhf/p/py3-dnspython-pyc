@@ -1,0 +1,13 @@
+name	py3-dnspython-pyc
+version	2.8.0-r2
+description	Precompiled Python bytecode for py3-dnspython
+url	https://www.dnspython.org/
+license	ISC
+size	546255
+installed-size	1545894
+depends	python3~3.14
+origin	py3-dnspython
+repo	main
+file	py3-dnspython-pyc-2.8.0-r2.apk
+checksum	Q1pVwqvs8jYK3IN4L024VslSzFObs=
+dep	python3~3.14	python3

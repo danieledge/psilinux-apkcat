@@ -1,0 +1,13 @@
+name	talloc-static
+version	2.6.0-r0
+description	Memory pool management library (static library)
+url	https://talloc.samba.org
+license	LGPL-3.0-or-later
+size	16905
+installed-size	62766
+depends	talloc-dev
+origin	talloc
+repo	main
+file	talloc-static-2.6.0-r0.apk
+checksum	Q1nRO1UgXTp1nvTktoqoE4FbJy7/Y=
+dep	talloc-dev	talloc-dev

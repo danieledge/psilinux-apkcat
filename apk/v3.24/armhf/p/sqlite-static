@@ -1,0 +1,13 @@
+name	sqlite-static
+version	3.54.1-r2
+description	C library that implements an SQL database engine (static library)
+url	https://www.sqlite.org/
+license	blessing
+size	890428
+installed-size	1762988
+depends	sqlite-dev
+origin	sqlite
+repo	main
+file	sqlite-static-3.54.1-r2.apk
+checksum	Q1iuOrxXLCj+XOxtosVKfOfE14Wbw=
+dep	sqlite-dev	sqlite-dev

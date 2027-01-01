@@ -1,0 +1,13 @@
+name	lua-dmvpn
+version	1.4.3-r2
+description	Dynamic Multipoint VPN
+url	https://gitlab.alpinelinux.org/alpine/dmvpn-tools
+license	MIT
+size	2348
+installed-size	1573
+depends	lua-asn1
+origin	dmvpn
+repo	main
+file	lua-dmvpn-1.4.3-r2.apk
+checksum	Q1Le9PudomXJd27yRMwJ1kSkx3bxg=
+dep	lua-asn1	lua-asn1

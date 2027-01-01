@@ -1,0 +1,12 @@
+name	leocad-doc
+version	26.12-r0
+description	CAD application for creating virtual LEGO models (documentation)
+url	https://www.leocad.org/
+license	GPL-2.0-or-later
+size	14162
+installed-size	24824
+depends	
+origin	leocad
+repo	community
+file	leocad-doc-26.12-r0.apk
+checksum	Q1nsYzjbg/MqisuvOFWVeKlf27SW0=

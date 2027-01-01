@@ -1,0 +1,12 @@
+name	limine-efi-x86
+version	12.13.0-r0
+description	Modern, secure, portable, multiprotocol bootloader and boot manager (IA-32 EFI image)
+url	https://limine-bootloader.org
+license	BSD-2-Clause
+size	195618
+installed-size	380928
+depends	
+origin	limine
+repo	main
+file	limine-efi-x86-12.13.0-r0.apk
+checksum	Q1dWLYUoIJ/7JloPvwP4dIAo1cV4U=

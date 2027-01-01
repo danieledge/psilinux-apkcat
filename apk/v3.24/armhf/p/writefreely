@@ -1,0 +1,15 @@
+name	writefreely
+version	0.17.3-r0
+description	Federated blogging from write.as
+url	https://writefreely.org
+license	AGPL-3.0-or-later
+size	12564891
+installed-size	38869484
+depends	/bin/sh so:libc.musl-armhf.so.1 so:libsqlite3.so.0
+origin	writefreely
+repo	community
+file	writefreely-0.17.3-r0.apk
+checksum	Q1hON8Z+AgISrmuaodzf/eVzyYHYI=
+dep	/bin/sh	busybox-binsh
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libsqlite3.so.0	sqlite-libs

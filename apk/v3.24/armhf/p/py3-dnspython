@@ -1,0 +1,13 @@
+name	py3-dnspython
+version	2.8.0-r2
+description	DNS toolkit for Python3
+url	https://www.dnspython.org/
+license	ISC
+size	236114
+installed-size	1095000
+depends	python3~3.14
+origin	py3-dnspython
+repo	main
+file	py3-dnspython-2.8.0-r2.apk
+checksum	Q1SxuqOkulYMwGG2vuSaouccz/EAs=
+dep	python3~3.14	python3

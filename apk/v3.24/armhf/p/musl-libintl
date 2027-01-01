@@ -1,0 +1,12 @@
+name	musl-libintl
+version	1.2.6-r5
+description	musl libintl.h header
+url	https://musl.libc.org/
+license	MIT
+size	1800
+installed-size	881
+depends	
+origin	musl
+repo	main
+file	musl-libintl-1.2.6-r5.apk
+checksum	Q14IUzltbtLwLMAyU1Labm8QG/qVE=

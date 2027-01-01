@@ -1,0 +1,12 @@
+name	forgejo-openrc
+version	15.0.15-r0
+description	Self-hosted Git service written in Go (OpenRC init scripts)
+url	https://forgejo.org
+license	GPL-3.0-or-later
+size	1921
+installed-size	635
+depends	
+origin	forgejo
+repo	community
+file	forgejo-openrc-15.0.15-r0.apk
+checksum	Q1b0P0lxH9ho6BuDZkI8ZFRExl4JM=

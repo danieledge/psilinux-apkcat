@@ -1,0 +1,12 @@
+name	libffi-dbg
+version	3.8.3-r0
+description	portable, high level programming interface to various calling conventions. (debug symbols)
+url	https://sourceware.org/libffi/
+license	MIT
+size	52966
+installed-size	111764
+depends	!libffi<3.8.3-r0 !libffi>3.8.3-r0
+origin	libffi
+repo	main
+file	libffi-dbg-3.8.3-r0.apk
+checksum	Q1SKibAJGkV7ErxfE2FVm9ZXYkd9E=

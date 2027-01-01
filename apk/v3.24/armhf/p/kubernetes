@@ -1,0 +1,12 @@
+name	kubernetes
+version	1.36.8-r0
+description	Container Cluster Manager
+url	https://kubernetes.io/
+license	Apache-2.0
+size	1406
+installed-size	1
+depends	
+origin	kubernetes
+repo	community
+file	kubernetes-1.36.8-r0.apk
+checksum	Q1cC7ArOFUwb1bLrrdG8B06e7y3W8=

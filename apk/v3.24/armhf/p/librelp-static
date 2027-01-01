@@ -1,0 +1,13 @@
+name	librelp-static
+version	1.15.0-r0
+description	The Reliable Event Logging Protocol library (static library)
+url	https://www.rsyslog.com
+license	Apache-2.0
+size	41587
+installed-size	109970
+depends	librelp-dev
+origin	librelp
+repo	main
+file	librelp-static-1.15.0-r0.apk
+checksum	Q1Oxoh4CxtKJmbU+ECSbd/18GOfm0=
+dep	librelp-dev	librelp-dev

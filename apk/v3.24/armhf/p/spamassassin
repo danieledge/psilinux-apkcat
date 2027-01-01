@@ -1,0 +1,14 @@
+name	spamassassin
+version	4.0.3-r0
+description	The Powerful #1 Open-Source Spam Filter
+url	https://metacpan.org/pod/Mail::SpamAssassin
+license	Apache-2.0
+size	100431
+installed-size	323996
+depends	perl-mail-spamassassin curl
+origin	spamassassin
+repo	main
+file	spamassassin-4.0.3-r0.apk
+checksum	Q1dT1QYiXSbv9R96lH0eptNFddDn4=
+dep	perl-mail-spamassassin	perl-mail-spamassassin
+dep	curl	curl

@@ -1,0 +1,13 @@
+name	glib-static
+version	2.88.4-r1
+description	Low-level core library that forms the basis for projects such as GTK and GNOME (static library)
+url	https://developer.gnome.org/glib/
+license	LGPL-2.1-or-later
+size	10049399
+installed-size	25153836
+depends	gettext-static
+origin	glib
+repo	main
+file	glib-static-2.88.4-r1.apk
+checksum	Q1asLEQ4pqbXzYC2+R4k3zWJuvkNU=
+dep	gettext-static	gettext-static

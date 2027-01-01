@@ -1,0 +1,14 @@
+name	cloud-init-datasource-digitalocean-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-digitalocean
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5130
+installed-size	6628
+depends	cloud-init-datasource-digitalocean=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-digitalocean-pyc-26.2.1-r0.apk
+checksum	Q12HsVh4llrmoNJlm6ZXprBBxamUc=
+dep	cloud-init-datasource-digitalocean=26.2.1-r0	cloud-init-datasource-digitalocean
+dep	python3~3.14	python3

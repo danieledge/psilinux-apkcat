@@ -1,0 +1,13 @@
+name	memcached-dev
+version	1.6.47-r0
+description	Distributed memory object caching system (development files)
+url	https://memcached.org/
+license	BSD-3-Clause
+size	52391
+installed-size	215489
+depends	memcached=1.6.47-r0
+origin	memcached
+repo	main
+file	memcached-dev-1.6.47-r0.apk
+checksum	Q1nGKkld1OQaTs6r2DO5UKAvUkUhQ=
+dep	memcached=1.6.47-r0	memcached

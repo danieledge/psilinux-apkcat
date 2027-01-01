@@ -1,0 +1,12 @@
+name	yt-dlp-doc
+version	2026.11.23-r0
+description	Command-line program to download videos from YouTube (documentation)
+url	https://github.com/yt-dlp/yt-dlp
+license	Unlicense
+size	100196
+installed-size	214759
+depends	
+origin	yt-dlp
+repo	community
+file	yt-dlp-doc-2026.11.23-r0.apk
+checksum	Q1MBpJDuRVyW4ispI5FZKMPDqXbpE=

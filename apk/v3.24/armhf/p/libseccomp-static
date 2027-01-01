@@ -1,0 +1,13 @@
+name	libseccomp-static
+version	2.6.2-r0
+description	interface to the Linux Kernel's syscall filtering mechanism (static library)
+url	https://github.com/seccomp/libseccomp
+license	LGPL-2.1-or-later
+size	59278
+installed-size	214684
+depends	libseccomp-dev
+origin	libseccomp
+repo	main
+file	libseccomp-static-2.6.2-r0.apk
+checksum	Q1mY8g57e3PQcu4vYrW53ewLX3AOM=
+dep	libseccomp-dev	libseccomp-dev

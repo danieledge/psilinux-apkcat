@@ -1,0 +1,13 @@
+name	containerd-openrc
+version	2.3.9-r0
+description	An open and reliable container runtime (OpenRC init scripts)
+url	https://containerd.io/
+license	Apache-2.0
+size	2853
+installed-size	2609
+depends	log_proxy
+origin	containerd
+repo	community
+file	containerd-openrc-2.3.9-r0.apk
+checksum	Q1n2qpddiozfMbyJ8KujJ4NX8K6A8=
+dep	log_proxy	log_proxy

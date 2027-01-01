@@ -1,0 +1,12 @@
+name	memcached-openrc
+version	1.6.47-r0
+description	Distributed memory object caching system (OpenRC init scripts)
+url	https://memcached.org/
+license	BSD-3-Clause
+size	2955
+installed-size	3223
+depends	
+origin	memcached
+repo	main
+file	memcached-openrc-1.6.47-r0.apk
+checksum	Q1c/N4H4nKXf2h+msOVOFtn8fSrWY=

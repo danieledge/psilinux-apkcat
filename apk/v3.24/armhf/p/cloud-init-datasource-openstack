@@ -1,0 +1,14 @@
+name	cloud-init-datasource-openstack
+version	26.2.1-r0
+description	Cloud-init OpenStack datasource
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	5193
+installed-size	10445
+depends	cloud-init=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-openstack-26.2.1-r0.apk
+checksum	Q16z/EaJCpKwh5iTe/6n/GcIGiuow=
+dep	cloud-init=26.2.1-r0	cloud-init
+dep	python3~3.14	python3

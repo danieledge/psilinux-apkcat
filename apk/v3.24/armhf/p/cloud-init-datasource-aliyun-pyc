@@ -1,0 +1,14 @@
+name	cloud-init-datasource-aliyun-pyc
+version	26.2.1-r0
+description	Precompiled Python bytecode for cloud-init-datasource-aliyun
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	10592
+installed-size	18970
+depends	cloud-init-datasource-aliyun=26.2.1-r0 python3~3.14
+origin	cloud-init
+repo	community
+file	cloud-init-datasource-aliyun-pyc-26.2.1-r0.apk
+checksum	Q1gHJHdocyHCCty2fxRMc+g+gzJcw=
+dep	cloud-init-datasource-aliyun=26.2.1-r0	cloud-init-datasource-aliyun
+dep	python3~3.14	python3

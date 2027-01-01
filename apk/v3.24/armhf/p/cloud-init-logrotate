@@ -1,0 +1,12 @@
+name	cloud-init-logrotate
+version	26.2.1-r0
+description	Cloud instance init scripts (logrotate configuration)
+url	https://cloud-init.io
+license	Apache-2.0 OR GPL-3.0-only
+size	1639
+installed-size	126
+depends	
+origin	cloud-init
+repo	community
+file	cloud-init-logrotate-26.2.1-r0.apk
+checksum	Q1kX0RgL2gpoaetVH2hTXoO3NNtzs=

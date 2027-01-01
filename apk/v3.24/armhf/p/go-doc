@@ -1,0 +1,12 @@
+name	go-doc
+version	1.26.12-r0
+description	Go programming language compiler (documentation)
+url	https://go.dev/
+license	BSD-3-Clause
+size	112114
+installed-size	390223
+depends	
+origin	go
+repo	community
+file	go-doc-1.26.12-r0.apk
+checksum	Q1IButZZpTqGuFqqUJMBmF/zrZzak=

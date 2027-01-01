@@ -1,0 +1,14 @@
+name	acf-squid
+version	0.11.1-r0
+description	Web-based system administration interface for squid
+url	https://gitlab.alpinelinux.org/acf/acf-squid
+license	GPL-2.0-only
+size	7087
+installed-size	19476
+depends	acf-core squid
+origin	acf-squid
+repo	main
+file	acf-squid-0.11.1-r0.apk
+checksum	Q1e79qsXQDMHK2NmYv6r6QNM3ftKc=
+dep	acf-core	acf-core
+dep	squid	squid

@@ -1,0 +1,12 @@
+name	cups-doc
+version	2.4.21-r0
+description	The CUPS Printing System (documentation)
+url	https://github.com/OpenPrinting/cups/
+license	Apache-2.0
+size	363580
+installed-size	1487576
+depends	
+origin	cups
+repo	main
+file	cups-doc-2.4.21-r0.apk
+checksum	Q1k0QhIRBctawReUwJB0O9/eGrQpE=

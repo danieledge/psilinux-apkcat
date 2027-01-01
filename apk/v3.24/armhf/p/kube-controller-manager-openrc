@@ -1,0 +1,13 @@
+name	kube-controller-manager-openrc
+version	1.36.8-r0
+description	Kubernetes - kube-controller-manager (OpenRC init scripts)
+url	https://kubernetes.io/
+license	Apache-2.0
+size	2034
+installed-size	698
+depends	openrc
+origin	kubernetes
+repo	community
+file	kube-controller-manager-openrc-1.36.8-r0.apk
+checksum	Q1K7xo9hccp22SacKcifW0dwT+qgo=
+dep	openrc	openrc

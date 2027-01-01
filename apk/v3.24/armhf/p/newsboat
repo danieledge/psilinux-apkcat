@@ -1,0 +1,22 @@
+name	newsboat
+version	2.45.1-r0
+description	RSS/Atom feed reader for text terminals
+url	https://newsboat.org/
+license	MIT
+size	2531849
+installed-size	5624188
+depends	so:libc.musl-armhf.so.1 so:libcurl.so.4 so:libgcc_s.so.1 so:libintl.so.8 so:libjson-c.so.5 so:libncursesw.so.6 so:libsqlite3.so.0 so:libstdc++.so.6 so:libstfl.so.0 so:libxml2.so.2
+origin	newsboat
+repo	community
+file	newsboat-2.45.1-r0.apk
+checksum	Q14ZD6YtlKim+eCQeds7GP/8nc9nc=
+dep	so:libc.musl-armhf.so.1	musl
+dep	so:libcurl.so.4	libcurl
+dep	so:libgcc_s.so.1	libgcc
+dep	so:libintl.so.8	libintl
+dep	so:libjson-c.so.5	json-c
+dep	so:libncursesw.so.6	libncursesw
+dep	so:libsqlite3.so.0	sqlite-libs
+dep	so:libstdc++.so.6	libstdc++
+dep	so:libstfl.so.0	stfl
+dep	so:libxml2.so.2	libxml2

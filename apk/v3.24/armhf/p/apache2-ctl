@@ -1,0 +1,13 @@
+name	apache2-ctl
+version	2.4.72-r0
+description	Apache control script
+url	https://httpd.apache.org/
+license	Apache-2.0
+size	3092
+installed-size	3413
+depends	lynx
+origin	apache2
+repo	main
+file	apache2-ctl-2.4.72-r0.apk
+checksum	Q1pFfIJ6RkqzB+ThDauEkC/6HJSE4=
+dep	lynx	lynx

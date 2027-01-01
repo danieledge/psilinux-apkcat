@@ -1,0 +1,13 @@
+name	kube-proxy
+version	1.36.8-r0
+description	Kubernetes - kube-proxy
+url	https://kubernetes.io/
+license	Apache-2.0
+size	14633030
+installed-size	46746713
+depends	iptables
+origin	kubernetes
+repo	community
+file	kube-proxy-1.36.8-r0.apk
+checksum	Q1mpbSB/JIneR5IERK3EWYSi7Qm60=
+dep	iptables	iptables

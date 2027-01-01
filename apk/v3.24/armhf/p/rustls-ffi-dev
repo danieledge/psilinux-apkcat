@@ -1,0 +1,14 @@
+name	rustls-ffi-dev
+version	0.15.7-r0
+description	Use Rustls from any language (development files)
+url	https://github.com/rustls/rustls-ffi
+license	Apache-2.0 AND MIT AND ISC
+size	2070952
+installed-size	7693989
+depends	rustls-ffi=0.15.7-r0 pkgconfig
+origin	rustls-ffi
+repo	community
+file	rustls-ffi-dev-0.15.7-r0.apk
+checksum	Q1rKfJAvAWt5qgnglLqGyzXfEkX+g=
+dep	rustls-ffi=0.15.7-r0	rustls-ffi
+dep	pkgconfig	pkgconf

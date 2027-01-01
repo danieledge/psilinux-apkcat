@@ -1,0 +1,14 @@
+name	acf-openssh
+version	0.11.3-r0
+description	Web-based system administration interface for openssh
+url	https://gitlab.alpinelinux.org/acf/acf-openssh
+license	GPL-2.0-only
+size	7560
+installed-size	18885
+depends	acf-core openssh
+origin	acf-openssh
+repo	main
+file	acf-openssh-0.11.3-r0.apk
+checksum	Q1WTc9WtoqpZq9e+8+I62IrkEG+2M=
+dep	acf-core	acf-core
+dep	openssh	openssh

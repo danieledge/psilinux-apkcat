@@ -1,0 +1,14 @@
+name	python3-tests
+version	3.14.11-r0
+description	The test modules from the main python package
+url	https://www.python.org/
+license	PSF-2.0
+size	41101214
+installed-size	167562242
+depends	libssl3>=3.3.0 libexpat>=2.9.0
+origin	python3
+repo	main
+file	python3-tests-3.14.11-r0.apk
+checksum	Q1cXgabrhoxIqkBK0OWk6+aJdbq7A=
+dep	libssl3>=3.3.0	libssl3
+dep	libexpat>=2.9.0	libexpat

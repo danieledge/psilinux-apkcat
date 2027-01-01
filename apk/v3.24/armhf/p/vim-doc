@@ -1,0 +1,12 @@
+name	vim-doc
+version	9.2.1611-r0
+description	Improved vi-style text editor (documentation)
+url	https://www.vim.org/
+license	Vim
+size	22577
+installed-size	26335
+depends	
+origin	vim
+repo	community
+file	vim-doc-9.2.1611-r0.apk
+checksum	Q1xLHz0ibY5vlZ52D8yHSm7Dd9T4k=

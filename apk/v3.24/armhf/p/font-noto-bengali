@@ -1,0 +1,14 @@
+name	font-noto-bengali
+version	2026.12.01-r0
+description	Noto Sans Bengali (UI) and Serif Bengali fonts
+url	https://github.com/notofonts/notofonts.github.io
+license	OFL-1.1
+size	8680063
+installed-size	18533271
+depends	fontconfig font-noto-common=2026.12.01-r0
+origin	font-noto
+repo	community
+file	font-noto-bengali-2026.12.01-r0.apk
+checksum	Q1F4rdYWmhzjFKcO4oNzKfrbeqw1Y=
+dep	fontconfig	fontconfig
+dep	font-noto-common=2026.12.01-r0	font-noto-common

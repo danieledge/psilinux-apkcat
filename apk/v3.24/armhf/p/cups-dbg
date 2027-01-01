@@ -1,0 +1,12 @@
+name	cups-dbg
+version	2.4.21-r0
+description	The CUPS Printing System (debug symbols)
+url	https://github.com/OpenPrinting/cups/
+license	Apache-2.0
+size	2875567
+installed-size	6822860
+depends	!cups-client<2.4.21-r0 !cups-client>2.4.21-r0 !cups-libs<2.4.21-r0 !cups-libs>2.4.21-r0 !cups<2.4.21-r0 !cups>2.4.21-r0 !ipptool<2.4.21-r0 !ipptool>2.4.21-r0
+origin	cups
+repo	main
+file	cups-dbg-2.4.21-r0.apk
+checksum	Q18lA4fgWYMRncMQHHmg0WBd5pOr4=

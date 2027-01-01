@@ -1,0 +1,12 @@
+name	cloudi-openrc
+version	2.0.7-r36
+description	Cloud computing framework for efficient, scalable, and stable soft-realtime event processing. (OpenRC init scripts)
+url	https://cloudi.org/
+license	MIT
+size	1946
+installed-size	633
+depends	
+origin	cloudi
+repo	community
+file	cloudi-openrc-2.0.7-r36.apk
+checksum	Q1pOhlMMrL6KDspcZzKkg5Dpo1SVg=
